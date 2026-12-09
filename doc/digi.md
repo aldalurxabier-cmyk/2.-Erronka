@@ -1,6 +1,6 @@
 ---
 layout: page
-title: PRODUKZIO-SEKTOREEI APLIKATUTAKO DIGITALIZAZIOA
+title: Digitalizazioa
 ---
 
 ## DIGITALIZAZIO PLANA
@@ -24,13 +24,13 @@ Horrez gain, giza baliabideen ikuspegitik erronka garrantzitsu bat identifikatu 
 ### 3. Planaren Helburuak
 Egoera horri buelta emateko, hurrengo lau hilabeteetarako helburu zehatz eta neurgarriak (SMART) finkatu ditugu: 
 
-- 1. Kudeaketa zentralizatzea: Enpresako eskaera, albaran eta fakturazio-fluxu guztiak ERP sistema bakar batean informatizatzea eta bateratzea lau hilabeteko epean. 
+1. Kudeaketa zentralizatzea: Enpresako eskaera, albaran eta fakturazio-fluxu guztiak ERP sistema bakar batean informatizatzea eta bateratzea lau hilabeteko epean. 
 
-- 2. Eraginkortasuna handitzea: Administrazio- eta fakturazio-prozesuetan ematen den denbora % 40 murriztea sistema martxan jarri eta bi hilabetera. 
+2. Eraginkortasuna handitzea: Administrazio- eta fakturazio-prozesuetan ematen den denbora % 40 murriztea sistema martxan jarri eta bi hilabetera. 
 
-- 3. Segurtasuna eta baimenak lerrokatzea: ERParen sarbide-profilak gure egungo karpeta-egiturarekin (Zuzendaritza, Kontabilitatea, GB eta Orokorra) bateratzea, babeskopia automatikoak ezarriz eta datuen babeserako araudia zorrotz betez. 
+3. Segurtasuna eta baimenak lerrokatzea: ERParen sarbide-profilak gure egungo karpeta-egiturarekin (Zuzendaritza, Kontabilitatea, GB eta Orokorra) bateratzea, babeskopia automatikoak ezarriz eta datuen babeserako araudia zorrotz betez. 
 
-- 4. Barne-autonomia lortzea: Kontabilitatea eta nominak kudeatuko dituen langile bat kontratatzea eta enpresa osoko lantaldea tresna berrian trebatzea. 
+4. Barne-autonomia lortzea: Kontabilitatea eta nominak kudeatuko dituen langile bat kontratatzea eta enpresa osoko lantaldea tresna berrian trebatzea. 
 
 ### 4. Ekintza-lerroak eta Ezarpen Prozesua
 Helburu horiek lortzeko, bi ekintza-lerro nagusitan banatutako ibilbide-orri ordenatu bat diseinatu dugu: 
