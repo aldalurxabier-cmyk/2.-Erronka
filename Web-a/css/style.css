@@ -1,11 +1,11 @@
 
+
 body {
     background-color: #141414;
     color: white;
     font-family: Arial;
     margin: 0;
     text-align: center;
-    
 }
 
 header {
@@ -31,7 +31,6 @@ nav a {
     border-radius: 15px;
 }
 
-
 h2 {
     text-align: center;
     margin-top: 40px;
@@ -43,16 +42,39 @@ h3 {
     text-align: center;
 }
 
-img {
+.pelikulak {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.pelikula {
+    text-align: center;
+    width: 200px;
+}
+
+.pelikula img {
     width: 180px;
     height: 250px;
     margin: 10px;
-    display: inline-block;
-    border-radius: 15px
+    display: block;
+    border-radius: 15px;
 }
-  
 
+.pelikula a {
+    display: block;
+    text-align: center;
+    color: #E50914;
+    text-decoration: none;
+    margin-top: 10px;
+}
 
 img:hover {
     transform: scale(1.1);
 }
+
+footer{background-color: #E50914;
+    padding: 20px;
+    text-align: center;
+    }
