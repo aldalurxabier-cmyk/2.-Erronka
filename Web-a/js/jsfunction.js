@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-function kalkulatu() {
-    alert("Kaixo!");
-}
+
 =======
 var Plana;
 var Hilabeteak;
