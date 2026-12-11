@@ -12,6 +12,8 @@ header {
     background-color: #E50914;
     padding: 20px;
     text-align: center;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 h1 {
@@ -78,3 +80,46 @@ footer{background-color: #E50914;
     padding: 20px;
     text-align: center;
     }
+
+    table{
+        border: #141414;
+        text-align: center;
+    }
+
+    .logoa {
+    width: 100px;
+    height: auto;}
+
+    table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+td {
+    border: 1px solid white;
+    padding: 12px 20px;
+}
+
+.planes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.planes img {
+    width: 250px;
+    border-radius: 20px;
+}
+
+
+
+button {
+    padding: 12px 30px;
+    font-size: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+   
+    
