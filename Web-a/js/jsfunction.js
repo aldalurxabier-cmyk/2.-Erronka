@@ -1,4 +1,12 @@
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+function kalkulatu() {
+    alert("Kaixo!");
+}
+=======
+>>>>>>> fa71fa8e80ea4334b8e28997ea1707285abb6792
 var Plana;
 var Hilabeteak;
 var Prezioa;
@@ -20,4 +28,8 @@ if (Hilabeteak <= 0) {
 } else {
     alert("Plan okerra sartu duzu.");
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 06d9747e470ec6c764dfcf62ac5acb34122520bb
+>>>>>>> fa71fa8e80ea4334b8e28997ea1707285abb6792
