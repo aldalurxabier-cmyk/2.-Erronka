@@ -20,3 +20,4 @@ if (Hilabeteak <= 0) {
 } else {
     alert("Plan okerra sartu duzu.");
 }
+
