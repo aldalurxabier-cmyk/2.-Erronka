@@ -1,35 +1,23 @@
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-function kalkulatu() {
-    alert("Kaixo!");
-}
-=======
->>>>>>> fa71fa8e80ea4334b8e28997ea1707285abb6792
+function kalkulatu() { 
 var Plana;
 var Hilabeteak;
 var Prezioa;
 
-Plana = parseInt(prompt("Sartu harpidetza plana (Oinarrizkoa, Estandarra edo Premium):"));
+Plana = parseInt(prompt("Sartu harpidetza plana (1, 2 edo 3):"));
 Hilabeteak = parseInt(prompt("Sartu hilabete kopurua (zenbaki osoa):"));
 
 if (Hilabeteak <= 0) {
     alert("Hilabete kopurua ez da zuzena.");
-} else if (Plana === Oinarrizkoa) {
+} else if (Plana === 1) {
     Prezioa = 5 * Hilabeteak;
     alert(Prezioa + ' €');
-} else if (Plana === Estandarra) {
+} else if (Plana === 2) {
     Prezioa = 10 * Hilabeteak;
     alert(Prezioa + ' €');
-} else if (Plana === Premium) {
+} else if (Plana === 3) {
     Prezioa = 15 * Hilabeteak;
     alert(Prezioa + ' €');
 } else {
     alert("Plan okerra sartu duzu.");
 }
-<<<<<<< HEAD
-
-=======
->>>>>>> 06d9747e470ec6c764dfcf62ac5acb34122520bb
->>>>>>> fa71fa8e80ea4334b8e28997ea1707285abb6792
+}
