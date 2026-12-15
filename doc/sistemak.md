@@ -46,7 +46,7 @@ Amaitzeko, sarean dauden kanpoko erabiltzaileei web orria ikusteko aukera ematek
 
 Web zerbitzaria martxan jartzeko pauso hauek jarraitu ditugu.
 
-- Administrador de Internet Information Service sartu.
+- **Administrador de Internet Information Service** sartu.
 - Eskuineko klik + agregar sitio web.
 - Izena jarri
 - Ruta sartu (Web orriko fitxategiak kopiatu ditugun karpeta)
@@ -82,12 +82,12 @@ RAID 5 sistemak datuak eta paritate-informazioa (akatsak zuzentzeko datuak) bana
 
 Paritatea akatsak zuzentzeko edo datuak berreskuratzeko erabiltzen den matematika-kalkulu bidezko informazio gehigarri bat da. Disko batek huts eginez gero, sistema gai da galdutako datuak eta geratzen diren diskoetako datuak nahiz paritatea konbinatuz informazio osoa berreraikitzeko.
 
-Abantailak:
+**Abantailak:**
 - Errendimendu ona irakurketa eta idazketan.
 - Biltegiratze-eraginkortasun hobea ematen du (espazioaren gehiengoa datuetarako aprobetxatzen da RAID 1ekin alderatuta).
 - Tolerantzia akatsen aurrean, disko baten hutsegitea jasaten du.
 
-Desabantailak:
+**Desabantailak:**
 
 - Disko bat hondatzen denean, berreraikitze prozesuak gailuaren baliabideak eta denbora asko eskatzen ditu.
 
@@ -118,34 +118,36 @@ Windows Server-en RAID 5 egiteko honako pausu hauek jarraitu behar dira: (Gutxie
 
 ### 4.2	RAID 5-aren hutsegitea simulazioa
 
-Aurretik aipatu dugun bezala, RAID 5 sistemaren abantaila nagusietako bat disko baten hutsegitearen aurrean ez gaituela daturik gabe eta salduta uzten da. Paritateari esker, bolumenak lanean jarraitu ahal izango du, eta disko berria zaharragatik aldatutakoan berriro egoera normalera itzuli ahal izango dugu. Hau benetan horrela dela egiaztatzeko, beste makina birtual batean RAID 5eko disko bat deskonektatu eta hutsegite-proba egin behar izan dugu.
+Aurretik aipatu dugun bezala, **RAID 5** sistemaren abantaila nagusietako bat disko baten hutsegitearen aurrean ez gaituela daturik gabe eta salduta uzten da. **Paritateari** esker, bolumenak lanean jarraitu ahal izango du, eta disko berria zaharragatik aldatutakoan berriro egoera normalera itzuli ahal izango dugu. Hau benetan horrela dela egiaztatzeko, beste makina birtual batean RAID 5eko disko bat deskonektatu eta hutsegite-proba egin behar izan dugu.
 
 Hauek dira jarraitu behar izan ditugun pausoak eta lortutako emaitzak:
 
-- Disko bat deskonektatu: Administrador de discos tresnan sartu eta RAID 5eko diskoetako bat gelditu behar izan dugu (Sin conexión egoeran jarriz). Une horretan bertan, RAID 5 bolumenak Error de redundancia egoera erakusten duela ikusi dugu.
+- **Disko bat deskonektatu:** Administrador de discos tresnan sartu eta RAID 5eko diskoetako bat gelditu behar izan dugu (Sin conexión egoeran jarriz). Une horretan bertan, RAID 5 bolumenak Error de redundancia egoera erakusten duela ikusi dugu.
 
-RAID 5 bolumena erredundantzia-errorearekin:
-
-argazkia
-
-- Bolumenaren funtzionamendua egiaztatu: Disko bat erorita egon arren, bolumenak eta bertako datuek martxan eta eskuragarri jarraitzen zutela egiaztatu behar izan dugu.
-
-Bolumenak lanean jarraitzen duela egiaztatzen:
+**RAID 5 bolumena erredundantzia-errorearekin:**
 
 argazkia
 
-- Diskoa berriro konektatu eta bolumena berraktibatu: Ondoren, diskoa berriro konektatu behar izan dugu (En línea jarriz) eta Reactivar volumen aukera sakatu behar izan dugu bolumena berriro sinkronizatzen hasteko.
+- **Bolumenaren funtzionamendua egiaztatu:** Disko bat erorita egon arren, bolumenak eta bertako datuek martxan eta eskuragarri jarraitzen zutela egiaztatu behar izan dugu.
 
-Diskoa berriro konektatuta eta bolumena berraktibatuta:
+**Bolumenak lanean jarraitzen duela egiaztatzen:**
 
 argazkia
 
-- Emaitza egiaztatu: Azkenik, berreraikitze-prozesua amaitu arte itxaron behar izan dugu, eta guztia hasieran zegoen bezala —egoera normalean eta daturik galdu gabe— gelditu dela ikusi dugu.
+- **Diskoa berriro konektatu eta bolumena berraktibatu:** Ondoren, diskoa berriro konektatu behar izan dugu (En línea jarriz) eta Reactivar volumen aukera sakatu behar izan dugu bolumena berriro sinkronizatzen hasteko.
+
+**Diskoa berriro konektatuta eta bolumena berraktibatuta:**
+
+argazkia
+
+- **Emaitza egiaztatu:** Azkenik, berreraikitze-prozesua amaitu arte itxaron behar izan dugu, eta guztia hasieran zegoen bezala —egoera normalean eta daturik galdu gabe— gelditu dela ikusi dugu.
 
 ### 4.3 Urruneko Mahaigaina (Escritorio Remoto)
 
 Hasierako konfigurazioarekin amaitzeko, Urruneko Mahaigaina (Escritorio Remoto) izeneko tresna ere gaitu eta prestatu dugu zerbitzariarentzako.
+
 Urruneko Mahaigaina urruneko ordenagailu edo zerbitzari baten mahaigainera eta saiora sare bidez konektatzeko aukera ematen duen tresna da, ekipoa fisikoki ukitu beharrik gabe bertan lan egin eta administratu ahal izateko. 
+
 Gure kasuan, aktibatzeko Konfigurazioan (Configuración) sartu behar izan gara eta Escritorio Remoto aktibatu behar izan dugu. Ondoren, bezerotik zerbitzariaren IPa idatzi behar izan dugu, eta zerbitzariko erabiltzaile-kontuaren izena eta pasahitza sartuta konektatu gara. 
 
 argazkia
