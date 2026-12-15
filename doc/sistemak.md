@@ -10,13 +10,15 @@ Lan honetan gure enpresaren azpiegitura eta zerbitzari-sistema eraiki behar izan
 ## 1. Eman zaizkigun irizpideak
 
 Proiektuari ekin aurretik, abiapuntua argi zehaztu behar izan dugu zein gailu eta ingurune behar ditugun gure enpresarako. Alde batetik, bi zerbitzari prestatu behar izan ditugu: bat ISARDen kokatutako web zerbitzaria izateko, eta bestea VirtualBox-en sortuko den enpresako zerbitzaria, non aurrerago domeinua, erabiltzaileak, taldeak, karpetak, GPO-ak eta antzekoak landu behar ditugun. 
+
 Zerbitzari horiez gain, hiru bezero ere egin behar izan ditugu VirtualBox-en, gure enpresako zerbitzariari lotuta eta bertan sortutako domeinuan sartuta egoteko; hiru bezero horietako bat MySQL datu-baseak zerbitzariarekin lotzeko erabili behar izan dugu. Hala ere, ISARDen sortutako web zerbitzariaren makinara sarbide fisikorik ez dugunez, web zerbitzariari segurtasun kopiak egiteko eta kopia horiek zerbitzariaren makina bertan ez egiteko, eskatutako bezeroez gain beste bezero bat gehiago sortu behar izan dugu ISARDen, elkar ikusi ahal izan daitezen. 
 
 ![Mi foto](img/Sistemak/1.png)
 
 ## 2. Web Zerbitzaria
 
-Lehenik, ISARDen makina sortu behar izan dugu web zerbitzariaren funtzioa betetzeko. Makina sortu ondoren, makinari izena jarri behar izan diogu: 3T-2ErronkaWeb 
+Lehenik, ISARDen makina sortu behar izan dugu web zerbitzariaren funtzioa betetzeko. Makina sortu ondoren, makinari izena jarri behar izan diogu: 3T-2ErronkaWeb.
+
 Jarraian, IP finkoa jarri behar izan diogu (192.168.70.51), eguneraketak egin behar izan ditugu (Windows eguneratu) eta beharrezko rolak aktibatu behar izan ditugu, zehazki web zerbitzaria eta segurtasun kopiak.
 
 
