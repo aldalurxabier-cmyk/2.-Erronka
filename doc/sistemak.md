@@ -62,8 +62,9 @@ Atal hauekin, gure web zerbitzaria guztiz martxan gelditu da eta funtzionamendu 
 
 Web zerbitzariaren oinarria jarrita, guztira lau bezero sortu behar izan ditugu: bat ISARDen segurtasun kopiak egiteko, eta hiru VirtualBox-en, VirtualBox-eko zerbitzarira konektatzeko. Bezero horietan guztietan Windows instalatu behar izan dugu, eta hasierako konfigurazioak egin behar izan dizkiegu, hala nola IP finkoak jarri, izenak aldatu eta antzeko egokitzapenak. 
 
-Bezeroen hasierako konfigurazioa:
+![Mi foto](img/Sistemak/11.png)
 
+![Mi foto](img/Sistemak/12.png)
 
 Gainera, MySQL bezeroari beharrezko softwarearen instalazioak egin behar izan dizkiogu, baita XAMPP softwarea instalatu ere. Bezero hauek domeinuan sartzea eta domeinuari lotutako gainontzeko egokitzapenak aurrerago egin behar izan ditugu. 
 
