@@ -56,9 +56,16 @@ Web zerbitzaria martxan jartzeko pauso hauek jarraitu ditugu.
 
 ![Mi foto](img/Sistemak/7.png)
 
-SEGURTASUN KOPIAK
+**SEGURTASUN KOPIAK**
 
 Atal hauekin, gure web zerbitzaria guztiz martxan gelditu da eta funtzionamendu egokiarekin aritu da.
+
+![Mi foto](img/Sistemak/13.png)
+
+![Mi foto](img/Sistemak/14.png)
+
+![Mi foto](img/Sistemak/15.png)
+
 
 ## 3. Bezeroak diren ekipoen hasierako konfigurazioa
 
