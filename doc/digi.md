@@ -18,4 +18,4 @@ Lan honetan, ikus-entzunezkoen streaming sektorean diharduen gure enpresaren eza
 4.	Eduki-fitxen eta lizentzia-datuen erregistro-txantiloi estandarizatua.
 
 Digitalizazio plana →
-[Sakatu hemen](doc/Digitalizazio Plana/Digitalizazio plana.pdf)
+[Sakatu hemen](doc/Digitalizazio Plana/Digitalizazio Plana.pdf)
