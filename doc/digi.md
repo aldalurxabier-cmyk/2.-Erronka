@@ -17,5 +17,4 @@ Lan honetan, ikus-entzunezkoen streaming sektorean diharduen gure enpresaren eza
 3.	Langile berrien harrera- eta sarbide-eskakizunen zerrenda sinplea (onboarding arina).
 4.	Eduki-fitxen eta lizentzia-datuen erregistro-txantiloi estandarizatua.
 
-Digitalizazio plana →
-[Sakatu hemen](doc/Digitalizazio Plana/Digitalizazio Plana.pdf)
+Digitalizazio plana → [Sakatu hemen](Digitalizazio Plana/Digitalizazio Plana.pdf)
