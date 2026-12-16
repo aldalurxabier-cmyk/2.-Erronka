@@ -139,13 +139,15 @@ Hauek dira jarraitu behar izan ditugun pausoak eta lortutako emaitzak:
 
 **Bolumenak lanean jarraitzen duela egiaztatzen:**
 
-argazkia
+![Mi foto](img/Sistemak/26.png)
 
 - **Diskoa berriro konektatu eta bolumena berraktibatu:** Ondoren, diskoa berriro konektatu behar izan dugu (En línea jarriz) eta Reactivar volumen aukera sakatu behar izan dugu bolumena berriro sinkronizatzen hasteko.
 
 **Diskoa berriro konektatuta eta bolumena berraktibatuta:**
 
-argazkia
+![Mi foto](img/Sistemak/18.png)
+
+![Mi foto](img/Sistemak/26.png)
 
 - **Emaitza egiaztatu:** Azkenik, berreraikitze-prozesua amaitu arte itxaron behar izan dugu, eta guztia hasieran zegoen bezala —egoera normalean eta daturik galdu gabe— gelditu dela ikusi dugu.
 
