@@ -17,11 +17,11 @@ Gelako sarea jadanik kalkulatuta genuenez, gure lehen urrats praktikoa gainontze
 
 Sareen kalkulua:
 
-Argazkia
+Argazkia (iker sarea kalkula argazkia)
 
 Kalkulu horiek egin ondoren, sareak horrela banatuta eta antolatuta utzi behar izan ditugu gure proiektuan: lehen azpisarea (192.168.0.0/25, 192.168.0.127/25 broadcast-arekin) 10 ekipo / inprimagailuen ingururako; bigarrena (192.168.0.128/27, 192.168.0.159/27 broadcast-arekin) 20 ekipo / bezeroen sarearentzat; eta hirugarrena (192.168.0.160/28, 192.168.0.175/28 broadcast-arekin) 100 ekipo / IT sarearen eskemarako. 
 
-Argazkia
+Argazkia (sare eskema paperean)
 
 ## 3. Sarearen eskema eta ibilbideak
 Sarea paperean diseinatu behar izan dugu, ondo ikusteko nola komunikatzen diren gailuak eta nongo paketeak nora bidali behar diren. Esku artean dugun eskeman ikusten da nola konektatzen den ISARD Server eta ISARD Server Segurtasun kopiak (192.168.70.x+50 eta , 192.168.70.x+75, gw 192.168.70.254) 192.168.70.0/24 sarearekin, eta hortik aurrera nola kateatu behar izan ditugun router-ak. R1 MIKROTIK (NAT), R2 LINKSYS (Ez NAT) eta R3 LINKSYS (Ez NAT) beren WAN eta LAN interfazeekin, baita gelako ekipo eta zerbitzariekin ere (Server: 192.168.0.3, Bezeroa1: 192.168.0.4, Bezeroa2: 192.168.0.5, Mysql: 192.168.0.6). 
