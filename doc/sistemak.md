@@ -105,23 +105,23 @@ Windows Server-en RAID 5 egiteko honako pausu hauek jarraitu behar dira: (Gutxie
 
 - Ireki Administrador de discos.
 
-(Argazkia)
+![Mi foto](img/Sistemak/19.png)
 
 - Egin klik eskuineko botoiaz diskoetako baten gune ez-esleituaren gainean eta hautatu Nuevo volumen RAID-5 (New RAID-5 Volume).
 
-(Argazkia)
+![Mi foto](img/Sistemak/20.png)
 
 - Gehitu gutxienez hiru disko hautatutako diskoen zerrendara.
 
-(Argazkia)
+![Mi foto](img/Sistemak/16.png)
 
 - Esleitu unitate-letra bat eta aukeratu fitxategi-sistema (NTFS).
 
-(Argazkia)
+![Mi foto](img/Sistemak/21.png)
 
 - Emaitza:
 
-(Argazkia)
+![Mi foto](img/Sistemak/18.png)
 
 ### 4.2	RAID 5-aren hutsegitea simulazioa
 
@@ -133,7 +133,7 @@ Hauek dira jarraitu behar izan ditugun pausoak eta lortutako emaitzak:
 
 **RAID 5 bolumena erredundantzia-errorearekin:**
 
-argazkia
+![Mi foto](img/Sistemak/22.png)
 
 - **Bolumenaren funtzionamendua egiaztatu:** Disko bat erorita egon arren, bolumenak eta bertako datuek martxan eta eskuragarri jarraitzen zutela egiaztatu behar izan dugu.
 
@@ -155,9 +155,19 @@ Hasierako konfigurazioarekin amaitzeko, Urruneko Mahaigaina (Escritorio Remoto) 
 
 Urruneko Mahaigaina urruneko ordenagailu edo zerbitzari baten mahaigainera eta saiora sare bidez konektatzeko aukera ematen duen tresna da, ekipoa fisikoki ukitu beharrik gabe bertan lan egin eta administratu ahal izateko. 
 
-Gure kasuan, aktibatzeko Konfigurazioan (Configuración) sartu behar izan gara eta Escritorio Remoto aktibatu behar izan dugu. Ondoren, bezerotik zerbitzariaren IPa idatzi behar izan dugu, eta zerbitzariko erabiltzaile-kontuaren izena eta pasahitza sartuta konektatu gara. 
+Gure kasuan, aktibatzeko Konfigurazioan (Configuración) sartu behar izan gara eta Escritorio Remoto aktibatu behar izan dugu. Ondoren, bezerotik zerbitzariaren IPa idatzi behar izan dugu, eta zerbitzariko erabiltzaile-kontuaren izena eta pasahitza sartuta konektatu gara.
 
-argazkia
+- Windows Server-en urreneko mahaigaina aktibatzen:
+
+![Mi foto](img/Sistemak/25.png)
+
+- Bezerotik urruneko mahaigainera konektatzen:
+
+![Mi foto](img/Sistemak/23.png)
+
+- Bezerotik urruneko mahaigainera konektatuta:
+
+![Mi foto](img/Sistemak/24.png)
 
 Urruneko Mahaigaina oso tresna erabilgarria da, zerbitzaria edo beste ekipo bat beste leku batean edo makina birtual batean dagoenean zuzenean eta azkar kudeatzeko aukera ematen duelako, denbora aurreztuz eta eguneroko administrazioko lanak asko erraztuz.
 
