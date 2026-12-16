@@ -31,16 +31,26 @@ Sarea paperean diseinatu behar izan dugu, ondo ikusteko nola komunikatzen diren 
 
 Sare eskema → [Sakatu hemen](Sare eskema/Sare eskema.pdf)
 
-Argazkiak fisikoki:
+Sare-diagrama horrekin batera, rutak (ibilbide estatikoak) zehaztu behar izan ditugu router-ek jakin dezaten zein gateway-ra bidali urruneko sareetara doazen paketeak. Adibidez, R1 (Mikrotik) router-ean 192.168.0.128/27 sarerako ibilbidea 192.168.0.2 gateway-arekin eta 192.168.0.160/28 sarerakoa ere 192.168.0.2 gateway-arekin jarri behar izan ditugu; R2 (Linksys) router-ean, berriz, 192.168.0.160/28 sarerako ibilbidea 192.168.0.130 gateway-arekin zehaztu behar izan dugu. 
+
+*Emandako irizpideetatik aparte, gure sarea "hobeagoa" izateko asmotan, 1. Routerraren LAN aldetik koektatuko den TPLink router bat jarri diogu. Router honi, WAN aldean, 1 rotuerreko sarean libre dagoen IP bat konfiguratu diogu (192.168.0.30/24) (LAN -> 192.168.10.1). Gailu inalambrikoak azken router honek duen Wifi konexiora konektatzen baitugu, gure Web horria ikusi ahal da beraietatik*
+
+Smartphone batetik Wifi konexiora lotu eta Gure web orria ikusten:
+
+Argazkia
+
+Gailuen argazkiak fisikoki:
 
 ![Mi foto](img/Sareak/02.jpg)
 ![Mi foto](img/Sareak/03.jpg)
 ![Mi foto](img/Sareak/04.jpg)
 
-* Router 1 = MikroTik RouterBoard
-* Router 2 = Linksys WRT54GS
-* Router 3 = Linksys LRT214
-* Router 4 = TP-Link Tp Link Archer C3200
+* Router 1 = MikroTik RouterBoard (admin/admin)
+* Router 2 = Linksys WRT54GS (admin/admin)
+* Router 3 = Linksys LRT214 (admin/admin)
+* Router 4 = TP-Link Tp Link Archer C3200 (3TALDEA/3T_123)
+
+*Router 4 WiFi sarea: SSID: 3TALDEA // Pasahitza: 3T_12345*
 
 Konexioak fisikoki:
 
@@ -48,12 +58,6 @@ Konexioak fisikoki:
 * Router 2 -> WAN = 1 Routerreko LAN / LAN = 3. Routerreko WAN
 * Router 3 -> WAN = 2 Routerreko LAN
 * Router 4 -> WAN = 1 Routerreko LAN
-
-Sare-diagrama horrekin batera, rutak (ibilbide estatikoak) zehaztu behar izan ditugu router-ek jakin dezaten zein gateway-ra bidali urruneko sareetara doazen paketeak. Adibidez, R1 (Mikrotik) router-ean 192.168.0.128/27 sarerako ibilbidea 192.168.0.2 gateway-arekin eta 192.168.0.160/28 sarerakoa ere 192.168.0.2 gateway-arekin jarri behar izan ditugu; R2 (Linksys) router-ean, berriz, 192.168.0.160/28 sarerako ibilbidea 192.168.0.130 gateway-arekin zehaztu behar izan dugu. 
-
-*Emandako irizpideetatik aparte, gure sarea "hobeagoa" izateko asmotan, 1. Routerraren LAN aldetik koektatuko den TPLink router bat jarri diogu. Router honi, WAN aldean, 1 rotuerreko sarean libre dagoen IP bat konfiguratu diogu (192.168.0.30/24). Gailu inalambrikoak azken router honek duen Wifi konexiora konektatzen baitugu, gure Web horria ikusi ahal da beraietatik*
-
-Kaptura argazkia movil
 
 ## 4. Sarea muntatu eta router-ak konfiguratu
 

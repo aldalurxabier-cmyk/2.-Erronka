@@ -56,9 +56,7 @@ Web zerbitzaria martxan jartzeko pauso hauek jarraitu ditugu.
 
 ![Mi foto](img/Sistemak/7.png)
 
-**SEGURTASUN KOPIAK**
-
-Atal hauekin, gure web zerbitzaria guztiz martxan gelditu da eta funtzionamendu egokiarekin aritu da.
+### 2.3 Segurtasun kopiak
 
 ![Mi foto](img/Sistemak/13.png)
 
@@ -66,6 +64,7 @@ Atal hauekin, gure web zerbitzaria guztiz martxan gelditu da eta funtzionamendu 
 
 ![Mi foto](img/Sistemak/15.png)
 
+Atal hauekin, gure web zerbitzaria guztiz martxan gelditu da eta funtzionamendu egokiarekin aritu da.
 
 ## 3. Bezeroak diren ekipoen hasierako konfigurazioa
 
@@ -90,6 +89,7 @@ RAID 5 sistemak datuak eta paritate-informazioa (akatsak zuzentzeko datuak) bana
 Paritatea akatsak zuzentzeko edo datuak berreskuratzeko erabiltzen den matematika-kalkulu bidezko informazio gehigarri bat da. Disko batek huts eginez gero, sistema gai da galdutako datuak eta geratzen diren diskoetako datuak nahiz paritatea konbinatuz informazio osoa berreraikitzeko.
 
 **Abantailak:**
+
 - Errendimendu ona irakurketa eta idazketan.
 - Biltegiratze-eraginkortasun hobea ematen du (espazioaren gehiengoa datuetarako aprobetxatzen da RAID 1ekin alderatuta).
 - Tolerantzia akatsen aurrean, disko baten hutsegitea jasaten du.
