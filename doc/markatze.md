@@ -35,6 +35,21 @@ Atal honetan, gure enpresarentzat webgune estatiko bat garatuko dugu, HTML, CSS 
 
 - **JS**: Web-orrialdeari funtzioak ezartzeko.
 
+## Webgunearen diseinua eta nabigazioa
+
+Webguneko nabigazioa orri guztietan antzekoa da. Goiburuan ZineStream-en logotipoa agertzen da, eta menuan lau botoi daude: Hasiera, Katalogoa, Harpidetza-planak eta Alokairua. Botoi horien bidez, erabiltzaileak webguneko orri batetik bestera joan daiteke.
+
+Erabiltzaileak hiru harpidetza-planak aukeratu ditzake, prezioak eta ezaugarriak ikusi, eta kalkulatu botoia erabiliz, aukeratutako planaren prezioa kalkulatu.
+
+
+Erabiltzaileak katalogoan nabigatu dezake, filmak eta telesailak ikusi, IMDb-n haien informazioa kontsultatu eta kartelen gainean klik eginez alokairuaren prezioa kalkulatu.
+
+![MI foto](../irudiak/edukia.png)
+
+
+
+
+
 ## HTML etiketak
 ```html
 <!DOCTYPE html>
@@ -344,16 +359,134 @@ lerrokatzen ditu.
 
 - **cursor**: Saguaren kurtsorearen itxura aldatzen du.
 
-## Webgunearen diseinua eta nabigazioa
 
-Webguneko nabigazioa orri guztietan antzekoa da. Goiburuan ZineStream-en logotipoa agertzen da, eta menuan lau botoi daude: Hasiera, Katalogoa, Harpidetza-planak eta Alokairua. Botoi horien bidez, erabiltzaileak webguneko orri batetik bestera joan daiteke.
-
-href atributuaren bidez, botoi bakoitza dagokion HTML fitxategiarekin lotzen dugu. CSSren bidez, botoien kolorea, forma, testuaren itxura eta kokapena zehazten ditugu.
-
-JavaScript erabiliz, bi funtzionalitate interaktibo garatu ditugu. Lehenengoa harpidetza-planen kostua kalkulatzeko da. Erabiltzaileak plan bat eta hilabete kopurua aukeratzen ditu, eta programak guztizko prezioa kalkulatzen du. Bigarrena filmen eta telesailen alokairuaren kostua kalkulatzeko da, alokatzeko alokatu nahi duzun film edo telesaien gainean sakatu behar duzu.
     
 
+## JS funtzioak
+### Kalkulatu funtzioa (Harpidetza-Plana)
 
+Funtzio hau harpidetza-planen prezioa kalkulatzeko sortu dugu. Lehenik, erabiltzaileari harpidetza-plana aukeratzeko eskatzen diogu **prompt()** metodoaren bidez (1, 2 edo 3). Ondoren, alokairuaren iraupena hilabetetan eskatzen diogu.
+
+**parseInt()** metodoa erabiltzen dugu sartutako datuak zenbaki oso bihurtzeko. Ondoren, **if** eta **else if** baldintzen bidez, aukeratutako plana eta hilabete kopurua egiaztatzen ditugu.
+
+- 1. plana: Hilabete bakoitzeko 5 € kalkulatzen ditugu.
+- 2. plana: Hilabete bakoitzeko 10 € kalkulatzen ditugu.
+- 3. plana: Hilabete bakoitzeko 15 € kalkulatzen ditugu.
+
+Hilabete kopurua 0 edo txikiagoa bada, errore-mezu bat erakusten diogu erabiltzaileari. Plan oker bat aukeratzean baita abisu bat erakusten da.
+
+Azkenik, aukeratutako planaren eta hilabete kopuruaren arabera, guztizko prezioa kalkulatzen dugu eta **alert()** metodoaren bidez eurotan erakusten diogu erabiltzaileari.
+
+FORMULA: **Planaren prezioa x hilabeteak**
+
+![Mi foto](../irudiak/harpidetza%20plana.png)
+
+### Funtzioaren kodea
+```js
+function kalkulatu() {
+
+var Plana;
+var Hilabeteak;
+var Prezioa;
+
+Plana = parseInt(prompt("Sartu harpidetza plana (1, 2 edo 3):"));
+Hilabeteak = parseInt(prompt("Sartu hilabete kopurua (zenbaki osoa):"));
+
+if (Hilabeteak <= 0) {
+    alert("Hilabete kopurua ez da zuzena.");
+} else if (Plana === 1) {
+    Prezioa = 5 * Hilabeteak;
+    alert(Prezioa + ' €');
+} else if (Plana === 2) {
+    Prezioa = 10 * Hilabeteak;
+    alert(Prezioa + ' €');
+} else if (Plana === 3) {
+    Prezioa = 15 * Hilabeteak;
+    alert(Prezioa + ' €');
+} else {
+    alert("Plan okerra sartu duzu.");
+}
+}
+```
+- **function**: Funtzio bat sortzeko erabiltzen da.
+
+- **var**: Aldagai bat deklaratzeko erabiltzen da.
+
+- **prompt()**: Erabiltzaileari datuak eskatzeko leiho bat irekitzen du.
+
+- **parseInt()**: Sartutako datua zenbaki oso bihurtzen du.
+
+- **if**: Baldintza bat egia den egiaztatzen du.
+
+- **else if**: Beste baldintza bat egia den egiaztatzen du.
+
+- **else**: Aurreko baldintzak betetzen ez direnean exekutatzen da.
+
+- **alert()**: Mezu bat pantailan erakusten du.
+
+- **===**: Bi balio berdinak diren konparatzen du.
+
+### Kalkulatufilmak eta Kalkulatutelesaiak funtzioak
+
+Funtzio hau filmen eta telesailen alokairuaren prezioa kalkulatzeko sortu dugu. Lehenik, erabiltzaileari alokairuaren iraupena hilabetetan eskatzen diogu **prompt()** metodoaren bidez.
+
+**Number()** metodoa erabiltzen dugu sartutako datua zenbaki bihurtzeko. Ondoren, **Number.isInteger()** metodoaren bidez zenbakia osoa den egiaztatzen dugu, eta **if** eta **else if** baldintzak erabiltzen ditugu datuak zuzenak diren konprobatzeko.
+
+Hilabete kopurua ez bada zuzena, errore-mezu bat erakusten diogu erabiltzaileari.
+
+Azkenik, kalkulatutako prezioa **alert()** metodoaren bidez eurotan erakusten diogu erabiltzaileari.
+
+ TELESAIAK: **y = x+2**
+
+ FILMA: **y = x^2 + x + 2**
+
+![Mi foto](../irudiak/film.png)
+### Funtzioaren kodea
+```js
+function kalkulatufilmak() {
+
+var Hilabeteak;
+var Prezioa;
+
+Hilabeteak = Number(prompt("Sartu hilabete kopurua (zenbaki osoa):"));
+
+if (!Number.isInteger(Hilabeteak) || Hilabeteak <= 1) {
+    alert("Hilabete kopurua ez da zuzena.");
+} else if (Hilabeteak > 1) {
+    Prezioa = Hilabeteak**2 + Hilabeteak + 2;
+    alert(Prezioa + ' €');
+}
+}
+function kalkulatutelesaiak() {
+
+    var Hilabeteak;
+    var Prezioa;    
+    
+    Hilabeteak = Number(prompt("Sartu hilabete kopurua (zenbaki osoa):"));
+
+    if (!Number.isInteger(Hilabeteak) || Hilabeteak <= 1) {
+    alert("Hilabete kopurua ez da zuzena.");
+} else if (Hilabeteak > 1) {
+    Prezioa = Hilabeteak+2;
+    alert(Prezioa + ' €');
+}
+}
+```
+- **function**: Funtzio bat sortzeko erabiltzen da.
+
+- **var**: Aldagai bat deklaratzeko erabiltzen da.
+
+- **Number()**: Sartutako datua zenbaki bihurtzen du.
+
+- **prompt()**: Erabiltzaileari datuak eskatzeko leiho bat irekitzen du.
+
+- **Number.isInteger()**: Zenbaki bat osoa den egiaztatzen du.
+
+- **if**: Baldintza bat egia den egiaztatzen du.
+
+- **else if**: Beste baldintza bat egia den egiaztatzen du.
+
+- **alert()**: Mezu bat pantailan erakusten du.
 
 
 
