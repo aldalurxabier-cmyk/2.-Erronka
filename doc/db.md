@@ -2,22 +2,6 @@
 layout: page
 title: Datu Baseak
 ---
-
-## Aurkibidea
-
-1. [Sarrera eta Datu-basearen Migrazioa (Access -> MariaDB/MySQL)](#1-sarrera-eta-datu-basearen-migrazioa-access---mariadbmysql)
-2. [Diseinu Fisikoa: Datu-basea eta Taulak Sortzea (`CREATE DATABASE` eta `CREATE TABLE`)](#2-diseinu-fisikoa-datu-basea-eta-taulak-sortzea-create-database-eta-create-table)
-3. [Gakoen Zehaztapenak eta Osotasun Erreferentziala (`PK` eta `FK`)](#3-gakoen-zehaztapenak-eta-osotasun-erreferentziala-pk-eta-fk)
-4. [Osotasun-arauak (6 Arauak)](#4-osotasun-arauak-6-arauak)
-5. [Datuen Txertaketa eta Eguneraketa (`INSERT`, `ALTER TABLE`, `UPDATE`)](#5-datuen-txertaketa-eta-eguneraketa-insert-alter-table-update)
-6. [Adimen Artifizialari (AA) Emandako PROMPT-ak eta Izandako Arazoak](#6-adimen-artifizialari-aa-emandako-prompt-ak-eta-izandako-arazoak)
-7. [Kontsultak (SQL)](#7-kontsultak-sql)
-8. [Transakzioak eta Datuen Osotasuna](#8-transakzioak-eta-datuen-osotasuna)
-9. [Integritate Erreferentzialaren Frogak Taula Gurasoetan (`UPDATE` eta `DELETE`)](#9-integritate-erreferentzialaren-frogak-taula-gurasoetan-update-eta-delete)
-10. [Urruneko Konexioa Bezero-ekipo Batetik](#10-urruneko-konexioa-bezero-ekipo-batetik)
-
----
-
 ## 1. Sarrera eta Datu-basearen Migrazioa (Access -> MariaDB/MySQL)
 
 Erronka 2 honen helburu nagusia gure streaming plataformaren azpiegitura teknologikoa martxan jartzea da. Plataformak katalogo zabala eskaintzen du (pelikulak, dokumentalak eta telesailak), eta arreta berezia jartzen die gai sozialei (**hezkidetza, bullying-a, sexu-indarkeria, LGTBIQ+ eta giza eskubideak**).
