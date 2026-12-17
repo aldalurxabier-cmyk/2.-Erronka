@@ -15,12 +15,12 @@ Atal honetan, gure enpresarentzat webgune estatiko bat garatuko dugu, HTML, CSS 
 
 - **Visual Studio Code**: Kodea idazteko eta editatzeko.
 
-![visalcode](../irudiak/visual.png)
+![Mi foto](../irudiak/visual.png)
 
 
 - **GitHub**: Fitxategiak gordetzeko eta lana antolatzeko.
 
-![Logo de ZineStream](../irudiak/github.png)
+![MI foto](../irudiak/github.png)
 
 ## Karpeta eta fitxategien egitura
 - **css/**: styleserronka.css fitxategia gordetzen du; webgunearen diseinua definitzen du.
