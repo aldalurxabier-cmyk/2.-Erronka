@@ -37,7 +37,8 @@ Sare-diagrama horrekin batera, rutak (ibilbide estatikoak) zehaztu behar izan di
 
 Smartphone batetik Wifi konexiora lotu eta Gure web orria ikusten:
 
-Argazkia
+![Mi foto](img/Sareak/14.jpg)
+![Mi foto](img/Sareak/15.jpg)
 
 Gailuen argazkiak fisikoki:
 
@@ -66,19 +67,44 @@ Lanari forma emateko, router-ak hasieratik prestatu behar izan ditugu. Lehenengo
 
 Router-era konexioa:
 
-argazkia
+![Mi foto](img/Sareak/16.png)
+![Mi foto](img/Sareak/17.png)
+![Mi foto](img/Sareak/18.png)
+![Mi foto](img/Sareak/19.png)
 
 Jarraian IP helbideak konfiguratu behar izan ditugu, bai LAN aldean bai WAN aldean, argi bereiziz zer den bakoitza eta zertarako erabiltzen den: WAN interfazeak kanpoko edo goiko sarearekin lotzeko balio du, eta LAN interfazeak router-ak kudeatzen duen barneko sarera bideratzeko. 
 
 IP helbideen konfigurazioa (LAN eta WAN):
 
-argazkia
+R1:
+
+![Mi foto](img/Sareak/20.png)
+
+R2:
+
+![Mi foto](img/Sareak/21.png)
+
+R3:
+
+![Mi foto](img/Sareak/22.png)
+![Mi foto](img/Sareak/23.png)
+
+R4:
+
+![Mi foto](img/Sareak/24.png)
+![Mi foto](img/Sareak/25.png)
 
 Ondoren rutak konfiguratu behar izan ditugu, azalduz zer diren eta zertarako egiten diren (sare ezberdinetan dauden gailuek elkarrekin hitz egin ahal izateko, paketeak gateway egokira bideratuz) eta gure kasuan zein ruta zehatz jarri behar izan ditugun. 
 
 Ruten konfigurazioa:
 
-argazkia
+R1:
+
+![Mi foto](img/Sareak/26.png)
+
+R2:
+
+![Mi foto](img/Sareak/27.png)
 
 ### 4.2. Sarearen muntaketa fisikoa eta loturak
 Router-ak konfiguratuta eta sarea muntatuta, gailu bakoitza zer zerekin lotu behar izan dugun zehaztu behar izan dugu —adibidez, 3. router-aren WAN interfazea 2. router-aren LAN interfazearekin konektatuz, eta horrela osotasuna osatuz—. Modu horretan, gure eskema logikoak bere isla fisikoa izan behar izan du sare osoan zehar. 
@@ -118,18 +144,19 @@ R3tik R2ra:
 
 Aurreko atalean ikusten den bezala, arazoak egon dira R3ren LANera *ping* egitean Router 1etik eta Router 2tik. Alderantziz, ordea, ez da arazorik egon.
 
-Hainbat ikerketa egin ondoren, ikusi dugun arazoa honako hau da: Router 3ak, defektuz, *firewall*aren konfigurazioan **HAU IDATZI!!!** funtzioa aktibatuta dakar, eta honek gure *ping* saiakera guztiak blokeatzen ditu. Horregatik, funtzio hori desaktibatu dugu eta arazoa konpontzea lortu dugu.
+Hainbat ikerketa egin ondoren, ikusi dugun arazoa honako hau da: Router 3ak, defektuz, Block WAN Request aukera aktibatuta zegoen, eta suebakiko (firewall) erregela batek WAN trafikoa ukatuta (deny) zeukan. Honek gure ping sahiakera guztiak blokeatzen zituen. Blokeoa desaktibatu dugu eta erregela berri bat sortu dugu WAN1 interfazearen trafikoa baimentzeko. Horren ondoren, ping egitean ez du arazorik izan.
 
 Konfigurazio-argazkia:
 
-argazkia
+![Mi foto](img/Sareak/28.png)
+![Mi foto](img/Sareak/29.png)
 
 *Ping* R1etik R3ra:
 
-argazkia
+![Mi foto](img/Sareak/30.png)
 
 *Ping* R2tik R3ra:
 
-argazkia
+![Mi foto](img/Sareak/31.png)
 
 Hau guztia konfiguratzea lortu ondoren, gure lanerako sare guztiak egoki konfiguratuta eta funtzionamendu onean geratu dira.
