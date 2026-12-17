@@ -58,6 +58,33 @@ Web zerbitzaria martxan jartzeko pauso hauek jarraitu ditugu.
 
 ### 2.3 Segurtasun kopiak
 
+### 2.3 Segurtasun kopiak
+Web zerbitzariaren konfigurazioarekin amaitzeko, zerbitzari honen segurtasun kopiak ere konfiguratu ditugu. Honi esker, egunen batean zerbitzariarekin arazorik izaten badugu, erraz berreskuratu ahalko dugu galdutako informazio guztia; beraz, oso tresna garrantzitsua da segurtasun kopiak egitea.
+
+Segurtasun kopiak martxan jartzeko honako pauso hauek jarraitu ditugu:
+
+* Aktibazioa: Lehenik eta behin, zerbitzarian segurtasun kopien rola aktibatu dugu.
+[Argazkia]
+
+* Konfigurazioa: Ireki Windows Server Backup kontsola eta hautatu Backup Schedule (Kopien Programazioa) abiarazteko.
+[Argazkia]
+
+* Pertsonalizazioa: Aukeratu Custom (Pertsonalizatua) modua, eta bertan markatu guk zehaztutako diskoak kopiatzeko: C: diskoa (sistema) eta E: diskoa (fitxategiak eta web orria).
+[Argazkia]
+
+* Maiztasuna eta euskarria: Zehaztu kopiak egunero ordu jakin batean egiteko (gure kasuan, gauean, bulegoa ixtean) eta esleitu helmuga gisa, gure kasuan, zerbitzaritik kanpo dagoen beste ekipo bat.
+[Argazkia]
+
+* Exekuzioa: Behin konfiguratuta, sistema eragileak berak automatikoki egingo ditu kopiak egunero, eta informatikariak eguneroko erregistroak (log-ak) edo emaitzak soilik egiaztatu beharko ditu, segurtasun kopiak ondo egin direla ziurtatzeko.
+[Argazkia]
+
+* Proba: Segurtasun kopia ondo abiarazten dela ikusteko, proba bat exekutatu dugu, abiarazte orduaren zain egon gabe. Horrela ikusi dugu kopia ondo egin duela, inolako arazorik gabe. Kopiak sortzen dituen artxiboak ere modu egokian gorde direla ikusi dugu, aurretik ezarri dugun bolumenean.
+[Argazkia]
+
+Segurtasun kopia beste ordenagailu batean gordeko dugula aipatu dugu. Hau egitea egokia da, zeren egunen batean zerbitzariak arazoak izaten baditu eta kopia lokalean bakarrik gordetzen badugu, arazoak izan ditzakegu hura berreskuratzeko. Hori dela eta, beste ordenagailuko bolumen bat partekatu dugu web zerbitzariarekin eta bertan egin ditugu segurtasun kopiak.
+
+Argazkia
+
 ![Mi foto](img/Sistemak/13.png)
 
 ![Mi foto](img/Sistemak/14.png)
@@ -74,9 +101,22 @@ Web zerbitzariaren oinarria jarrita, guztira lau bezero sortu behar izan ditugu:
 
 ![Mi foto](img/Sistemak/12.png)
 
-Gainera, MySQL bezeroari beharrezko softwarearen instalazioak egin behar izan dizkiogu, baita XAMPP softwarea instalatu ere. Bezero hauek domeinuan sartzea eta domeinuari lotutako gainontzeko egokitzapenak aurrerago egin behar izan ditugu. 
+Gainera, MySQL bezeroari beharrezko softwarearen instalazioak egin behar izan dizkiogu, baita XAMPP softwarea instalatu ere. Bezero hauek domeinuan sartzea eta domeinuari lotutako gainontzeko egokitzapenak aurrerago egin behar izan ditugu.
 
-XAMPP-en azalpena eta instalazioa datu baseetako atalean azalduta.
+XAMPP kode irekiko software-pakete bat da, web zerbitzari bat (Apache) eta datu-baseen kudeaketa-sistema bat (MariaDB/MySQL) barne hartzen dituena, phpMyAdmin bezalako kudeaketa-tresnekin batera.
+
+Gure proiektuan, XAMPP datu-baseak sortzeko, egituratzeko eta horien gainean kontsultak egiteko erabiltzen dugu. Tresna honi esker, datu-baseak modu erraz eta bisualean kudea ditzakegu, taulak definituz eta informazioa eskuratzeko edo aldatzeko beharrezkoak diren kontsultak (query-ak) exekutatuz, baita aplikazioetatik datu-base horietarako konexioak eta probak eginez ere.
+
+XAMPP Programaren argazkia:
+(Argazkia)
+
+Kontsolaren Argazkia:
+(Argazkia)
+
+Datu Baseak ikusi eta kontsultak egiteko erabiltzen dugun interfaze grafikoa:
+(Argazkia)
+
+Mysql-ra konektatzeko sarbidearen konfigurazioa datu baseetako atalean azalduta.
 
 ## 4. VirtualBox-eko enpresako zerbitzariaren hasierako konfigurazioa
 
