@@ -24,7 +24,7 @@ if (Hilabeteak <= 0) {
 }
 }
 
-function kalkulatu2() {
+function kalkulatufilmak() {
 
 var Film_Prezioa
 var Telesail_Prezioa
@@ -56,3 +56,5 @@ alert("Telesail prezioa: " + Telesail_Prezioa + " €");
 
 
 }
+
+function kalkulatutelesaiak() {}
