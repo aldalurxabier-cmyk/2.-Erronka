@@ -57,8 +57,6 @@ Web zerbitzaria martxan jartzeko pauso hauek jarraitu ditugu.
 ![Mi foto](img/Sistemak/7.png)
 
 ### 2.3 Segurtasun kopiak
-
-### 2.3 Segurtasun kopiak
 Web zerbitzariaren konfigurazioarekin amaitzeko, zerbitzari honen segurtasun kopiak ere konfiguratu ditugu. Honi esker, egunen batean zerbitzariarekin arazorik izaten badugu, erraz berreskuratu ahalko dugu galdutako informazio guztia; beraz, oso tresna garrantzitsua da segurtasun kopiak egitea.
 
 Segurtasun kopiak martxan jartzeko honako pauso hauek jarraitu ditugu:
@@ -108,15 +106,18 @@ XAMPP kode irekiko software-pakete bat da, web zerbitzari bat (Apache) eta datu-
 Gure proiektuan, XAMPP datu-baseak sortzeko, egituratzeko eta horien gainean kontsultak egiteko erabiltzen dugu. Tresna honi esker, datu-baseak modu erraz eta bisualean kudea ditzakegu, taulak definituz eta informazioa eskuratzeko edo aldatzeko beharrezkoak diren kontsultak (query-ak) exekutatuz, baita aplikazioetatik datu-base horietarako konexioak eta probak eginez ere.
 
 XAMPP Programaren argazkia:
-(Argazkia)
+
+![Mi foto](img/Sistemak/27.png)
 
 Kontsolaren Argazkia:
-(Argazkia)
+
+![Mi foto](img/Sistemak/28.png)
 
 Datu Baseak ikusi eta kontsultak egiteko erabiltzen dugun interfaze grafikoa:
-(Argazkia)
 
-Mysql-ra konektatzeko sarbidearen konfigurazioa datu baseetako atalean azalduta.
+![Mi foto](img/Sistemak/29.png)
+
+Mysql-ra beste ekipo batetik konektatzeko sarbidearen konfigurazioa datu baseetako atalean azalduta.
 
 ## 4. VirtualBox-eko enpresako zerbitzariaren hasierako konfigurazioa
 
