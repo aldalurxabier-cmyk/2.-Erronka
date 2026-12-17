@@ -350,7 +350,7 @@ Webguneko nabigazioa orri guztietan antzekoa da. Goiburuan ZineStream-en logotip
 
 href atributuaren bidez, botoi bakoitza dagokion HTML fitxategiarekin lotzen dugu. CSSren bidez, botoien kolorea, forma, testuaren itxura eta kokapena zehazten ditugu.
 
-JavaScript erabiliz, bi funtzionalitate interaktibo garatu ditugu. Lehenengoa harpidetza-planen kostua kalkulatzeko da. Erabiltzaileak plan bat eta hilabete kopurua aukeratzen ditu, eta programak guztizko prezioa kalkulatzen du. Bigarrena filmen eta telesailen alokairuaren kostua kalkulatzeko da.
+JavaScript erabiliz, bi funtzionalitate interaktibo garatu ditugu. Lehenengoa harpidetza-planen kostua kalkulatzeko da. Erabiltzaileak plan bat eta hilabete kopurua aukeratzen ditu, eta programak guztizko prezioa kalkulatzen du. Bigarrena filmen eta telesailen alokairuaren kostua kalkulatzeko da, alokatzeko alokatu nahi duzun film edo telesaien gainean sakatu behar duzu.
     
 
 
