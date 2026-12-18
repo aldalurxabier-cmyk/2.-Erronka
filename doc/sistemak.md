@@ -260,7 +260,7 @@ Urrats guztiak egin ondoren, Configuración - Sistema - Dominio o grupo de traba
 
 Horrela, ekipoa domeinuan sartu dugu.
 
-![Mi foto](img/Sistemak/36.png)
+![Mi foto](img/Sistemak/32.png)
 
 ![Mi foto](img/Sistemak/37.png)
 
