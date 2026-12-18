@@ -752,25 +752,22 @@ USE Erronka2_DB;
 START TRANSACTION;
 
 -- 1. Erabiltzaile berria sartu Erabiltzailea taulan
-INSERT INTO Erabiltzailea (sortze_data, pasahitza, posta, abizena)
-VALUES ('2026-12-17', 'PasahitzaBerria26!', 'ane.mendia@gmail.com', 'Mendia');
-
--- Sortu berri den ErabiltzaileID balioa aldagaian gorde
-SET @azken_erabiltzailea = LAST_INSERT_ID();
+INSERT INTO Erabiltzailea (ErabiltzaileID, sortze_data, pasahitza, posta, abizena)
+VALUES (52, '2026-12-17', 'PasahitzaBerria26!', 'ane.mendia@gmail.com', 'Mendia');
 
 -- 2. Erabiltzaile horri harpidetza-plana esleitu Plana taulan
 INSERT INTO Plana (izena, prezioa, Hasiera_data, Amaiera_data, ErabiltzaileID)
-VALUES ('Premium', 15.99, '2026-12-17', '2027-01-17', @azken_erabiltzailea);
+VALUES ('Premium', 15.99, '2026-12-17', '2027-01-17', 52);
 
 -- 3. Erabiltzaile horren profil nagusia sortu Profila taulan
 INSERT INTO Profila (izena, mota_rol, ErabiltzaileID)
-VALUES ('Ane Nagusia', 'Heldua', @azken_erabiltzailea);
+VALUES ('Ane Nagusia', 'Heldua', 52);
 
 -- Aldaketa guztiak behin betiko gorde
 COMMIT;
 ```
 
-* **Egiaztapena**: Transakzioa baieztatu ondoren (`COMMIT`), hiru taulak `INNER JOIN` bidez lotuz egiaztatu dugu erabiltzailea (`ErabiltzaileID = 52`), bere `Premium` plana eta `Ane Nagusia` profila behar bezala gorde direla:
+* **Egiaztapena**: Transakzioa baieztatu ondoren (COMMIT), hiru taulak INNER JOIN bidez lotuz egiaztatu dugu erabiltzailea (ErabiltzaileID = 52), bere Premium plana eta Ane Nagusia profila behar bezala gorde direla:
 
 ![Transakzioa 1 - COMMIT emaitza](img/db/25_transakzioa_01.png)
 
@@ -784,15 +781,12 @@ USE Erronka2_DB;
 START TRANSACTION;
 
 -- 1. Edukiaren datu orokorrak sartu Edukiak taula gurasoan
-INSERT INTO Edukiak (titulua, estrenatze_data, adin_gutxienekoa)
-VALUES ('Itzaletik Argira', '2026-12-17', 12);
-
--- Sortutako EdukiaID gako nagusia jaso
-SET @azken_edukia = LAST_INSERT_ID();
+INSERT INTO Edukiak (EdukiaID, titulua, estrenatze_data, adin_gutxienekoa)
+VALUES (52, 'Itzaletik Argira', '2026-12-17', 12);
 
 -- 2. Pelikularen datu espezifikoa sartu Pelikulak taulan
 INSERT INTO Pelikulak (EdukiaID, iraupena)
-VALUES (@azken_edukia, 118);
+VALUES (52, 118);
 
 -- Bi tauletako aldaketak baieztatu
 COMMIT;

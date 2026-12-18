@@ -221,3 +221,48 @@ Hasierako konfigurazioaren ondoren, hauek dira gure ekipoek momentu hauetan ditu
 ![Mi foto](img/Sistemak/10.png)
 
 ## 6. Domeinua sortu eta bezeroak diren ekipoak bertara batu
+
+Domeinua sare batean dauden ordenagailuak, erabiltzaileak eta baliabideak zentralizatutako sistema baten bidez kudeatzeko erabiltzen den sistema da. Windows Server-en, Active Directory erabiltzen da erabiltzaileak, taldeak, ordenagailuak eta baimenak administratzeko.
+
+### 6.1 Beharrezko rolak instalatzea
+Lehenik, Windows Server-en Administrador del servidor ireki dugu. Ondoren, Administrar - Agregar roles y características aukeratu dugu. Instalazio motan Instalación basada en características o en roles hautatu egin dugu, eta hurrengo pantailan gure zerbitzaria aukeratu dugu.
+
+### 6.2 Active Directory instalatzea
+
+Zerbitzariaren rolak aukeratzeko pantailan, Servicios de dominio de Active Directory markatu dugu. Agertzen den leihoan Agregar características sakatu egin dugu. Ondoren, Siguiente sakatu eta azkenik Instalar botoiari eman dugu. Horrela, Active Directory instalatu dugu.
+
+![Mi foto](img/Sistemak/34.png)
+
+### 6.3 Zerbitzaria domeinu-kontrolatzaile bihurtzea
+
+Instalazioa amaitutakoan, Administrador del servidor barruan bandera horia agertzen zaigu. Bertan klik egin eta Promover este servidor a controlador de dominio aukeratu dugu. Horrela, domeinu berri bat sortzeko konfigurazioa lortzen dugu.
+
+### 6.4 Domeinu berria sortzea
+
+Irekitzen den leihoan Agregar un nuevo bosque aukerari eman diogu. Ondoren, sortu nahi dugun domeinuaren izena idatzi dugu **2Erronka3T.lan**.
+
+![Mi foto](img/Sistemak/35.png)
+
+### 6.5 Domeinua konfiguratzea
+
+Basoa berria sortzerakoan eta domeinuari izena jarri ondoren,domeinuari pasahitza jarri diogu:**A1234@**.
+Pasahitza ipintzerakoan Instalar botoiari eman diogu eta domeinua sortu dugu.
+
+![Mi foto](img/Sistemak/36.png)
+
+### 6.6 Bezeroa domeinura sartzea
+
+Domeinua sortu ondoren, domeinuan bertan bezeroak sortu ditugu: **ortega.iker**, **ortuzar.oier**, **aldalur.xabier** eta **martinez.jokin**.
+
+Ekipoa domeinuan sartu aurretik, sarearen konfigurazioa egin dugu. Ekipoaren IP helbidea domeinuan ezarritako rangoan jarri dugu, eta DNSan zerbitzariaren IP helbidea jarri dugu.
+
+Urrats guztiak egin ondoren, Configuración - Sistema - Dominio o grupo de trabajo atalean sartu gara, eta dominio ipintzen duen atalean guk sortutako domeinuaren izena jarri dugu.
+
+Horrela, ekipoa domeinuan sartu dugu.
+
+![Mi foto](img/Sistemak/32.png)
+
+![Mi foto](img/Sistemak/37.png)
+
+
+
