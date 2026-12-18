@@ -123,6 +123,12 @@ Mysql-ra beste ekipo batetik konektatzeko sarbidearen konfigurazioa datu baseeta
 
 VirtualBox-en sortu behar izan dugun enpresako zerbitzarian Windows instalatu behar izan dugu, ekipoaren izena jarri behar izan diogu eta IP finkoa esleitu behar izan diogu. Ondoren, lau disko gehitu behar izan dizkiogu makinari: horietatik hirurekin RAID 5 bat osatu dugu, gure enpresako fitxategiek erabiliko duten bolumena izango dena, eta laugarren diskoa segurtasun kopiak egiteko utzi dugu. 
 
+![Mi foto](img/Sistemak/96.png)
+
+![Mi foto](img/Sistemak/95.png)
+
+![Mi foto](img/Sistemak/108.png)
+
 ### 4.1 Zerbitzariaren diskoak eta RAID 5 konfigurazioa:
 
 RAID 5 sistemak datuak eta paritate-informazioa (akatsak zuzentzeko datuak) banatzen ditu matrizea osatzen duten disko guztien artean. Disko batek huts eginez gero, paritateari esker galdutako datuak berreraiki daitezke.
