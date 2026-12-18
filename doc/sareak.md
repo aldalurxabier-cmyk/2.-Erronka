@@ -43,8 +43,6 @@ Smartphone batetik Wifi konexiora lotu eta Gure web orria ikusten:
 Gailuen argazkiak fisikoki:
 
 ![Mi foto](img/Sareak/02.jpg)
-![Mi foto](img/Sareak/03.jpg)
-![Mi foto](img/Sareak/04.jpg)
 
 * Router 1 = MikroTik RouterBoard (admin/admin)
 * Router 2 = Linksys WRT54GS (admin/admin)
