@@ -159,4 +159,30 @@ Konfigurazio-argazkia:
 
 ![Mi foto](img/Sareak/31.png)
 
+## 7. DHCP Aktibatu 3 Routerretan
+
+Konfigurazioarekin amaitzeko, 4 routerretan DHCP aktibatzea erabaki dugu, horrela sareko gailu guztiei automatikoki esleituko die beharrezko sare-konfigurazioa (IP helbidea, azpisare-maskara, ate-bidea edo gateway eta DNS zerbitzariak).
+
+Honi esker, onako hau lortu dugu:
+
+* Denbora aurreztea: Ez dugu IP helbidea eskuz konfiguratu behar gailu bakoitzean.
+* Erroreak saihestea: IP helbideak ez dira errepikatzen (gatazkarik ez).
+* Kudeaketa erraza: Router bakoitzak bere sare edo azpisare propioa (VLAN edo LAN) automatikoki kudeatzen du.
+
+R1:
+
+![Mi foto](img/Sareak/32.png)
+
+R2:
+
+![Mi foto](img/Sareak/33.png)
+
+R3:
+
+![Mi foto](img/Sareak/34.png)
+
+R4:
+
+![Mi foto](img/Sareak/35.png)
+
 Hau guztia konfiguratzea lortu ondoren, gure lanerako sare guztiak egoki konfiguratuta eta funtzionamendu onean geratu dira.
