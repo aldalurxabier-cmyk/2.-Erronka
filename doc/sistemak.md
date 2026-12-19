@@ -270,5 +270,240 @@ Horrela, ekipoa domeinuan sartu dugu.
 
 ![Mi foto](img/Sistemak/37.png)
 
+## 7. Erabiltzaileak eta Taldeak
+Domeinua sortu ondoren, enpresako kideek erabiliko dituzten erabiltzaileak eta taldeak sortu behar izan ditugu. Hau egitea ezinbestekoa dugu, lankide bakoitzak bere lanera ondo egokitutako sarbideak eta baimenak eduki ditzan. Hori guztia domeinu batean ondo antolatzeko, AUak (Antolakuntza Unitateak; gaztelaniaz, UO) sortu ditugu gure domeinuan.
 
+Antolakuntza Unitate (AU) bat domeinu baten barruko objektuak (erabiltzaileak, taldeak eta ekipoak) hierarkikoki antolatzeko eta horiei politika zehatzak aplikatzeko erabiltzen den edukiontzia da. Horri esker, domeinuko lantaldeak, ekipoak eta erabiltzaileak modu antolatuan geratzen dira.
 
+2Erronka3T.lan domeinua sortu ondoren, ZineStream AU nagusia sortu dugu, eta haren barruan egitura hau prestatu dugu: 
+
+* Ekipoak: domeinuko ordenagailuak/zerbitzariak biltzeko.
+* Erabiltzaileak: lan sail ezberdinetan banatuta, honako azpi-AU hauekin:
+    - Giza Baliabideak
+    - Kontabilitatea
+    - Zuzendaritza
+* Taldeak: baimenak eta sarbideak kudeatzeko taldeak biltzeko.
+
+Hauek dira sortu ditugun AUak:
+
+![Mi foto](img/Sistemak/126.png)
+
+AUak sortu ondoren, domeinura batu ditugun ekipo guztiak Computers edukiontzitik Ekipoak AUra pasatu ditugu: 2ERRONKAMYSQL, 3T-2ERRONKABEZ1 eta 3T-2ERRONKABEZ2.
+
+![Mi foto](img/Sistemak/127.png)
+
+Jarraian, erabiltzaileak sortu ditugu. Hauek Erabiltzaileak AUaren barruan sartu ditugu, bakoitza dagokion taldeko AUan. Horrez gain, AU horietan erabiltzaile mota bakoitzerako txantiloi gisa erabiliko dugun erabiltzaile bat sortu dugu; desgaituta edukiko dugu, inork erabili ez dezan. Erabiltzaile berri bat sortzerakoan, txantiloi bat prest izateak denbora asko aurrezten lagundu dezake, erabiltzaileei ezaugarri komun batzuk banaka jarri ordez, txantiloitik hartuko bailituzke.
+
+Sortutako erabiltzaileak hauek dira:
+* Ortuzar.Oier
+* Ortega.Iker
+* Aldalur.Xabier
+* Martinez.Jokin
+
+Argazkiak (erabiltzaileak + txantilloiak)
+![Mi foto](img/Sistemak/128.png)
+![Mi foto](img/Sistemak/129.png)
+![Mi foto](img/Sistemak/130.png)
+
+Erabiltzaileak eta txantiloiak sortzen adibidea:
+![Mi foto](img/Sistemak/77.png)
+![Mi foto](img/Sistemak/78.png)
+![Mi foto](img/Sistemak/79.png)
+
+Amaitzeko, bi motatako taldeak sortu ditugu. Alde batetik, talde globalak, kide bakoitza zein sailetakoa den definitzen dutenak; eta bestetik, talde lokalak, bata "taldearen izena irakurri" izenarekin eta bestea "taldearen izena irakurri + idatzi" izenarekin. Talde lokal horietako kide (Miembro de) gisa talde globala jarri dugu. Talde lokalak horrela antolatzeak asko errazten du baimenak emateko lana, ez baitago erabiltzaile guztiei banaka baimenak ematen jardun beharrik.
+
+Talde hauek sortu dira:
+* Zuzendaritza: Ortuzar.Oier eta Ortega.Iker
+* Giza baliabideak: Aldalur.Xabier
+* Kontabilitatea: Martinez.Jokin
+
+![Mi foto](img/Sistemak/76.png)
+![Mi foto](img/Sistemak/82.png)
+![Mi foto](img/Sistemak/83.png)
+![Mi foto](img/Sistemak/84.png)
+![Mi foto](img/Sistemak/85.png)
+![Mi foto](img/Sistemak/86.png)
+![Mi foto](img/Sistemak/87.png)
+![Mi foto](img/Sistemak/88.png)
+
+*Beste talde eta erabiltzaileak modu berean antolatuta*
+
+Honekin, gure lan-eremua eta eman beharreko baimenak modu egokian prestatzen hasteko moduan gaude.
+
+## 9. Segurtasun Kopiak
+Segurtasun-kopiak (backup-ak) egitea ezinbesteko neurria da edozein enpresatan. Gaur egun, informazioa da erakunde baten aktibo garrantzitsuenetako bat. Zibereraso baten aurrean (adibidez, ransomware-a), giza akats baten ondorioz, sistema-hutsegite bategatik edo hondamendi natural bategatik datuak galtzeak ondorio kritikoak izan ditzake (lan-geldialdiak, galerak ekonomikoak edo enpresaren izen onaren kaltea). Segurtasun-kopiak egitearen helburu nagusia negozioaren jarraitutasuna bermatzea da, edozein intzidentzia gertatuta ere datuak berreskuratu ahal izateko.
+
+### 9.1 RAID teknologia eta Segurtasun Kopiak
+Nahiz eta RAID konfigurazio bat izateak gure zerbitzarian datuak ez galtzeko hardware-mailako segurtasuna eta erredundantzia eman, RAID bat ez da segurtasun-kopia bat.
+
+RAID-ak fitxategi-sistema edo disko fisiko baten akatsen aurrean babesten gaitu (adibidez, disko bat hondatzen bada, martxan jarraitzea ahalbidetzen du), baina ez gaitu babesten ustekabeko ezabaketen, fitxategi korruptuen, malware/ransomware bidezko enkriptazioen edo hondamendi fisikoen aurrean. RAID batean fitxategi bat ezabatzen bada, berehala ezabatzen da disko guztietan. Horregatik, RAID-a izanda ere, segurtasun-kopiak egitea guztiz beharrezkoa da.
+
+### 9.2 RPO (Recovery Point Objective) zer da?
+RPO (Recovery Point Objective) edo Berreskuratze puntua dugu. Honekin enpresak bere jardueran onartu dezakeen gehienezko datu-galera denbora neurtzen dugu. Adibidez, azken kopia egin zenetik sistema erori den unera arte igarotako denbora adierazten du.
+
+Gure enpresaren kasuan: Gure enpresak RPO = 24 ordu ezarri du, hau da, egunero egingo ditugu segurtasun-kopiak. Modu honetan, intzidentzia bat gertatuz gero, gehienez ere egun bakarreko lana galduko litzateke.
+
+### 9.3 Segurtasun-kopia motak eta ezberdintasunak
+Segurtasun-kopiak egiteko hiru estrategia nagusi daude:
+
+* Osoa (Full): Aukeratutako fitxategi eta sistema guztien kopia oso bat egiten da, lehenago kopiatuta dauden kontuan hartu gabe.
+* Kopia egiteko denbora: Oso altua (fitxategi guztiak kopiatzen direlako).
+* Berreskuratzeko denbora: Oso azkarra (kopia bakarra atzitu eta berreskuratu behar delako).
+* Inkrementala (Incremental): Azken segurtasun-kopiatik (osoa edo inkrementala) aldatu edo sortu diren datuak bakarrik kopiatzen dira.
+* Kopia egiteko denbora: Oso azkarra eta leku gutxi hartzen du.
+* Berreskuratzeko denbora: Motela. Berreskuratzeko azken kopia osoa LEHENIK eta ondoren egindako kopia inkremental GUZTIAK segida ordenatuan kargatu behar dira.
+* Diferentziala (Differential): Azken kopia OSOAZ geroztik aldatu diren fitxategi guztiak kopiatzen dira.
+* Kopia egiteko denbora: Tartekoa (egunak aurrera egin ahala kopiaren tamaina handituz doa).
+* Berreskuratzeko denbora: Tartekoa/Azkarra (azken kopia osoa + azken kopia diferentziala bakarrik behar dira).
+
+Gure enpresaren estrategia: Gure enpresak hasieran kopia oso bat (Full) egingo du, eta hortik aurrera egunero kopia inkrementala egingo du. Horrela, biltegiratze-lekua eta kopia egiteko denbora optimizatzen ditugu eguneroko datuak gal ez daitezen.
+
+### 9.4 Zergatik aukeratu dugu Inkrementala eta ez Diferentziala?
+* Zerbitzarian segurtasun-kopietarako bideratutako bolumena 100 GB-koa da. Kopia diferentzial bat egitean, azken kopia osoaz geroztik aldatutako DENA berriro kopiatzen dira egunero; beraz, ostiraleko kopia diferentziala astelehenekoa baino askoz handiagoa izaten da. Kopia Inkrementalarekin, aldiz, egun horretan bertan aldatutakoa soilik kopiatzen denez, diskoko espazioa gutxien kargatzen duen metodoa da.
+* Eguneroko kopiak egiteko denbora ahalik eta laburrena izatea lortzen dugu. Lan-jarduna ez da moteltzen eta kopiak azkar eta arin burutzen dira.
+* RPO (24 ordu) betetzea: Gure helburua eguneroko datuak ez galtzea denez eta kopia inkrementalak azkarrak direnez, gauero atzera pausorik gabe kopiak osotasunean egingo direla ziurtatzen digu.
+
+Berreskuratze-denbora zertxobait luzeagoa izan daitekeen arren (kopia osoa + inkremental guztiak kargatu behar direlako), gure enpresaren lehentasuna eguneroko biltegiratze-lekua ez saturatzea eta kopia azkarrak egitea da. Horregatik hautatu dugu metodo hau.
+
+### 9.5 3-2-1 Araua
+Datuen segurtasun osoa bermatze aldera, industrian estandarra den 3-2-1 segurtasun-araua aplikatuko dugu:
+
+* 3 kopia gutxienez: Datuen 3 kopia izatea (1 jatorrizkoa/produkziokoa + 2 babes-kopia).
+* 2 euskarri ezberdinetan: Kopiak gutxienez bi gailu edo euskarri mota ezberdinetan gorde behar dira (adibidez, zerbitzariaren barne-bolumenean eta kanpoko disko gogorretan).
+* 1 kopia enpresatik kanpo (Offsite): Kopia gutxienez leku fisiko ezberdin baten gorde behar da.
+Nola aplikatuko dugu gure kasuan?
+* Kopia bat zerbitzarian bertan gordeko da (laster berreskuratzeko).
+* Beste bi kopiak kanpoko bi disko gogor ateragarri desberdinetan (HDD extraible) gordeko dira.
+* Kanpoko disko gogor hauetako bat enpresan bertan gordeko da, zerbitzaria bera hondatuko balitz adibidez, arazori ez izateko babes kopia hartzerako garaian. Bestea berriz, enpresatik kanpora eramango da (zuzendarietako baten etxean gordeko da). Hau egiteko arrazoia honako hau dugu: Enpresan intzidentzia larri bat gertatzen bada (adibidez, sute bat, uholde bat edo lapurreta bat), enpresako gailu fisiko guztiak suntsituta ere, kanpoan dagoen kopiaren bidez datu guztiak berreskuratu ahal izango dira.
+
+### 9.6 Gure enpresaren ezarpena (Konfigurazio zehatza)
+Gure sisteman segurtasun-kopien plana honela geratuko da ezarrita:
+
+* Zerbitzariko bolumena: 50 GB-ko bolumen finko bat erabiliko da zerbitzarian segurtasun-kopiak gordetzeko.
+![Mi foto](img/Sistemak/131.png)
+* Kopiatuko diren elementuak:
+- C: Diskoa (Zerbitzariaren sistema eragilea eta konfigurazioak).
+- D: Diskoa (Enpresako fitxategi guztiak gordetzen diren bolumena).
+* Maiztasuna: Kopiak egunero egingo dira automatikoki. Goizeko 03:00 tan egingo dira kopiak, enpresako langileak lanean ari diren bitartean egitea baino egokiagoa da ordu hauetan egitea, zerbitzariaren errendimenduan eragina izan dezakeelako segurtasun kopia egiteak (kopia egiten ari den bitartean makalago ibili ahal da zerbitzaria).
+* Mantentze-lana: Informatikariak egunero errebisatu eta egiaztatuko du kopiak zuzen eta egitura egokiarekin egin direla.
+
+### 9.7 Nola automatizatu segurtasun kopiak
+Windows Server-en segurtasun-kopiak automatizatzeko, sistemak berak dakarren jatorrizko tresna erabiliko dugu: Windows Server Backup.
+
+Segurtasun kopiak nola automatizatu?
+* Instalazioa: Server Manager (Zerbitzuen Kudeatzailea) atalean sartu eta Add roles and features aukeratik Windows Server Backup instalatu.
+
+* Konfigurazioa: Ireki Windows Server Backup kontsola eta hautatu Backup Schedule (Kopien Programazioa) abiarazteko.
+
+* Pertsonalizazioa: Aukeratu Custom (Pertsonalizatua) modua, eta bertan markatu guk zehaztutako diskoak kopiatzeko: C: diskoa (sistema) eta D: diskoa (enpresako fitxategiak).´
+
+![Mi foto](img/Sistemak/50.png)
+
+* Maiztasuna eta Euskarria: Zehaztu kopiak egunero ordu jakin batean egiteko (Gure kasuan gauean, bulegoa itxitakoan) eta esleitu helmuga gisa gure 50 GB-ko bolumen finkoa eta kanpoko disko gogorrak (HDD extraible).
+![Mi foto](img/Sistemak/49.png)
+* Exekuzioa: Behin konfiguratuta, sistema eragileak berak automatikoki egingo ditu kopiak egunero, eta informatikariak soilik eguneroko log-ak edo emaitzak egiaztatu beharko ditu, segurtasun kopiak ondo egin direla egiaztatzeko.
+![Mi foto](img/Sistemak/51.png)
+* Proba: Segurtasun kopia ondo abiarazten dela ikusteko, proba bat exekutatu dugu, abiarazte orduaren zain egon gabe. Horrela ikusi dugu kopia ondo egin duela, inolako arazorik gabe. Kopiak sortzen dituen artxiboak ere modu egokian gorde direla ikusi dugu, aurretik ezarri dugun bolumenean. Amaitzeko, berreskuratze bat egin dugu, ordenagailuak modu egokian berreskuratzen dituela fitxategian ikusiz
+![Mi foto](img/Sistemak/52.png)
+![Mi foto](img/Sistemak/53.png)
+
+## 12 Urruneko kudeaketa (Active Directory, Windows Admin Center)
+Atal honetan, oso erabilgarria izan daitekeen tresna bat jarri dugu martxan. Windows 11 bezeroetan, Windows Admin Center softwarea instalatu dugu. Honi esker, gure zerbitzariko Active Directory-a bezeroa den ekipo batetik administratu dezakegu. Honek zerbitzariraino joan gabe gure Active Directory-a beste ekipo batetik kontrolatzeko aukera ematen digu, eta hori oso praktikoa da.
+
+Hau aktibatzeko, honako pauso hauek jarraitu ditugu:
+* Hasteko, ekipo bezeroan Windows 11k dituen ezaugarri batzuk aktibatu ditugu (ezaugarri hauek ezin dira aktibatu Windows Home edizioan; Pro bertsioa izan behar da). Aktibatu diren ezaugarriak «RSAT» (Remote Server Administration Tools): Active Directory Domain Services eta Group Policy Management dira. 
+
+![Mi foto](img/Sistemak/115.png)
+
+* Jarraian, zerbitzarian domeinuko administratzaile kontu bat sortu dugu, Kudeaketa izenarekin, eta Administratzaileak eta Domeinuko administratzaileak taldeetan sartu dugu. 
+
+![Mi foto](img/Sistemak/132.png)
+![Mi foto](img/Sistemak/133.png)
+
+* Honen ondoren, ekipo bezeroan Windows Admin Center instalatu dugu. Instalatzerako garaian, gure zerbitzariaren izena eta domeinua jarri dizkiogu; izan ere, hori izango da urrunetik kontrolatu nahi den Active Directory-a.
+
+![Mi foto](img/Sistemak/116.png)
+
+* Amaitzeko, Windows Admin Center exekutatu dugu, eta web-nabigatzailean aurretik sortu dugun Kudeaketa erabiltzailea eta bere pasahitza sartu ditugu. 
+
+(ARGAZKIA)
+
+Azkenik, zerbitzariko Active Directory-a ikustera eta honen urruneko kontrola izatera iritsi gara.
+
+## 13 Windows Update Services (WSUS)
+
+Oraingo honetan, gure domeinuan dauden ekipoen eguneraketak kudeatzeko zerbitzu bat aktibatu dugu: Windows Update Services, hain zuzen. Honi esker, ekipo guztiak modu zentralizatuan eguneratu ahal izango ditugu. Honek eguneroko lanean arazo asko ekiditea ekar dezake; izan ere, eguneraketak lan-orduetatik kanpo egiteko programatu ditzakegu, adibidez.
+
+Hauek dira jarraitu ditugun urratsak:
+* Windows Update Services rola aktibatu dugu.
+
+* Jarraian, instalazioko laguntzailea exekutatu dugu. 
+
+![Mi foto](img/Sistemak/117.png)
+
+* Eguneraketak egiteko behar diren fitxategiak gorde eta kudeatzeko karpeta bat sortu dugu gure zerbitzarian (D:\WSUS), eta Windows Update-rekin lotu dugu. 
+
+![Mi foto](img/Sistemak/134.png)
+
+* Eguneraketetarako nahi ditugun hizkuntzak, ezaugarriak eta bestelakoak hautatu ditugu. 
+
+![Mi foto](img/Sistemak/118.png)
+![Mi foto](img/Sistemak/119.png)
+![Mi foto](img/Sistemak/120.png)
+
+* Eguneraketak egiteko ordua hautatu dugu. Goizeko 5:00ak jarri ditugu, segurtasun-kopien ondoren egiteko eta, horrela, arazoak ekiditeko. 
+
+(Argazkia)
+
+* Laguntzailearekin amaitu, eta WSUS exekutatu dugu.
+Amaitzeko, WSUS barruan gure sarean eguneraketak aplikatu nahi dizkiegun bezeroak gehitu eta sinkronizatzen utzi ditugu, eta hauen eguneraketak exekutatzen direla probatu dugu, zerbitzua ondo konfiguratu dugula egiaztatzeko. 
+
+![Mi foto](img/Sistemak/121.png)
+
+(Argazkiak)
+
+Honekin, WSUS zerbitzua egoki konfiguratzea eta martxan jartzea lortu dugu.
+
+## 14 WDS (Windows Deployment Services) bidezko inplementazioa VirtualBox-en
+WDS Windows Server-eko rol bat da, eta sare bidez (PXE) sistema eragileak makina bezeroetan urrunetik instalatzeko aukera ematen du. Horrela, ez da beharrezkoa bezero bakoitzean USB edo euskarri fisiko bat eskuz kudeatzea; makina saretik abiatzen da eta zerbitzariko irudiak erabiltzen ditu.
+
+ISO fitxategia nola sartu sare isolatu batean
+Sare isolatu batean (Barne sarea / Internal Network) kanpoko sarerik ez egoteak ez du WDS eragozten:
+1.	Ostalarian (host): Windows 10/11-eko ISO fitxategia deskargatu.
+2.	Zerbitzariaren makina birtualean (VirtualBox): Joan Configuración → Almacenamiento → Controlador IDE / Unidad óptica atalera eta hautatu Seleccionar un archivo de disco (ISO fitxategia).
+3.	Fitxategiak ateratzea: Zerbitzariaren barruan, ISO muntatutako unitatetik sources\boot.wim eta sources\install.wim fitxategiak hartuko ditu WDS (Hauek aurretik kopiatu ditugu karpetara copiatu ditugu). Oharra: WDS-k install.wim behar du; ISOak install.esd badu, aurretik .wim formatura bihurtu beharko da (Horretarako erabili dugun Powershell komandoa: dism /export-image /SourceImageFile:D:\sources\install.esd /SourceIndex:1 /DestinationImageFile:C:\install.wim /Compress:max /CheckIntegrity).
+4.	Sareko isolamendua mantentzea: Bi makina birtualek sare-egokitzaile bera erabili behar dute Barne sarea (Internal Network) moduan (izen bera jarrita, adibidez intnet).
+### 14.1 Aurrebaldintzak
+* Active Directory (AD DS) eta DNS martxan (2Erronka3T.lan domeinua).
+* DHCP zerbitzaria sare berean (bezeroari IP helbidea esleitzeko).
+* Biltegiratze-espazioa: WDS-ren RemoteInstall biltegirako NTFS partizio edo disko bat (Gure kasuan: D:/WSD).
+* Sare-konfigurazioa: Server eta Bezeroa VirtualBox-eko Barne sarea berean konektatuta.
+
+### 14.2 Inplementazio-prozesua pausoz pauso
+
+1. WDS rola instalatu zerbitzarian.
+
+Ireki Administrador del servidor → Agregar roles y características eta hautatu Servicios de implementación de Windows (Deployment Server eta Transport Server markatuta).
+
+2. WDS konfiguratu: AD integrazioa eta PXE.
+
+Ireki Servicios de implementación de Windows, egin eskuin-klik zerbitzarian → Configurar servidor, aukeratu Integrado con Active Directory eta zehaztu RemoteInstall karpeta (D:/WDS). DHCP zerbitzari berean badago, markatu DHCP atxikitzea saihesteko/konfiguratzeko aukerak; PXE erantzunean, aukeratu Responder a todos los equipos cliente (conocidos y desconocidos).
+
+Egiaztapena: Morroiak akatsik gabe amaitzen du eta zerbitzariaren zuhaitza sortzen da.
+
+3. Boot eta Install irudiak gehitu: ISO muntatutik.
+
+Muntatutako ISOtik, gehitu Imágenes de arranque atalean sources\boot.wim eta Imágenes de instalación atalean (talde bat sortuta, adib. Windows10 edo Windows11) sources\install.wim.
+
+Egiaztapena: Bi irudi-zerrendetan agertzen dira egoera aktiboarekin.
+
+4. Zerbitzua abiarazi:WDS egoera.
+
+Egin eskuin-klik zerbitzarian → Todas las tareas → Iniciar.
+Egiaztapena: Zerbitzariaren ikonoak egoera aktiboa/berdea erakusten du.
+
+5. Bezeroa prestatu eta PXE bidez abiarazi: VirtualBox bezeroa.
+
+Sortu makina birtual berri bat disko hutsarekin (ISOrik gabe), esleitu Barne sarea bera, gaitu sareko abiaraztea (Sistema → Orden de arranque → Red markatuta) eta piztu. DHCPtik IPa jasotzean, sakatu F12 (edo dagokion tekla) WDS instalatzailean sartzeko.
+
+Hau egindakoan, Windows-aren instalazio menura iritsi gara eta sistema eragilea instalatu ahal izan dugu.
