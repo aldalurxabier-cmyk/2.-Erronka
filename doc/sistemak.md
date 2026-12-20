@@ -62,26 +62,20 @@ Web zerbitzariaren konfigurazioarekin amaitzeko, zerbitzari honen segurtasun kop
 Segurtasun kopiak martxan jartzeko honako pauso hauek jarraitu ditugu:
 
 * Aktibazioa: Lehenik eta behin, zerbitzarian segurtasun kopien rola aktibatu dugu.
-[Argazkia]
 
 * Konfigurazioa: Ireki Windows Server Backup kontsola eta hautatu Backup Schedule (Kopien Programazioa) abiarazteko.
-[Argazkia]
 
 * Pertsonalizazioa: Aukeratu Custom (Pertsonalizatua) modua, eta bertan markatu guk zehaztutako diskoak kopiatzeko: C: diskoa (sistema) eta E: diskoa (fitxategiak eta web orria).
-[Argazkia]
 
 * Maiztasuna eta euskarria: Zehaztu kopiak egunero ordu jakin batean egiteko (gure kasuan, gauean, bulegoa ixtean) eta esleitu helmuga gisa, gure kasuan, zerbitzaritik kanpo dagoen beste ekipo bat.
-[Argazkia]
 
 * Exekuzioa: Behin konfiguratuta, sistema eragileak berak automatikoki egingo ditu kopiak egunero, eta informatikariak eguneroko erregistroak (log-ak) edo emaitzak soilik egiaztatu beharko ditu, segurtasun kopiak ondo egin direla ziurtatzeko.
-[Argazkia]
 
 * Proba: Segurtasun kopia ondo abiarazten dela ikusteko, proba bat exekutatu dugu, abiarazte orduaren zain egon gabe. Horrela ikusi dugu kopia ondo egin duela, inolako arazorik gabe. Kopiak sortzen dituen artxiboak ere modu egokian gorde direla ikusi dugu, aurretik ezarri dugun bolumenean.
-[Argazkia]
 
 Segurtasun kopia beste ordenagailu batean gordeko dugula aipatu dugu. Hau egitea egokia da, zeren egunen batean zerbitzariak arazoak izaten baditu eta kopia lokalean bakarrik gordetzen badugu, arazoak izan ditzakegu hura berreskuratzeko. Hori dela eta, beste ordenagailuko bolumen bat partekatu dugu web zerbitzariarekin eta bertan egin ditugu segurtasun kopiak.
 
-Argazkia
+Argazkiak:
 
 ![Mi foto](img/Sistemak/13.png)
 
