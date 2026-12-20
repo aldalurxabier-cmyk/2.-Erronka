@@ -327,26 +327,58 @@ Honekin, gure lan-eremua eta eman beharreko baimenak modu egokian prestatzen has
 ## 8. Fitxategiak / baimenak
 Lehenik eta behin, Windows Server-en karpeta egitura bat sortu dugu. Horretarako,  Este equipo atalean sartu eta RAID5 (D:) unitatean ZineStreamSL izeneko karpeta nagusia sortu dugu. Karpeta horren barruan, enpresa antolatzeko lau azpikarpeta sortu ditugu: Orokorra, Kontabilitatea, Giza Baliabideak eta Zuzendaritza.
 
+![Mi foto](img/Sistemak/54.png)
+
 Karpeta-egitura sortu ondoren, erabiltzaile taldeak dagozkien karpetekin lotu ditugu eta bakoitzari beharrezko baimenak esleitu dizkiogu. Baimen horiek enpresa baten funtzionamendua kontuan hartuta konfiguratu ditugu, sail bakoitzak bere lanerako behar duen informazioa soilik eskuratu ahal izateko. Hau egiteko gutxieneko pribilegioen printzipioa jarraitu dugu, erabiltzaile bakoitzari behar dituen baimenak emanez eta AGDLP irizpidea ere jarraitu ditugu. 
 
 Lehenik, ZineStreamSL karpeta nagusia partekatu dugu, Uso compartido avanzado-n. Bertan,Usuarios autentificados taldea gehitu eta Control total baimena eman diogu. Horrela, domeinuan autentifikatutako erabiltzaileek karpeta partekatura sartzeko aukera dute.
 
+![Mi foto](img/Sistemak/59.png)
+
 Ondoren, azpikarpeta bakoitzean sartu eta Seguridad atalean baimenak konfiguratu ditugu. Adibidez, Orokorra karpetan, Giza Baliabideak_Irakurri eta Kontabilitatea_Irakurri taldeek irakurtzeko baimena dute. Zuzendaritza_Irakurri_Idatzi taldeak, berriz, irakurtzeko eta idazteko baimena du. Gainerako karpetetan ere antzeko prozedura jarraitu dugu, sail bakoitzari dagozkion baimenak emanez.
+
+![Mi foto](img/Sistemak/55.png)
+
+![Mi foto](img/Sistemak/56.png)
+
+![Mi foto](img/Sistemak/57.png)
 
 Gainera, azpikarpeta guztietan herentzia desgaitu dugu. Horrela, karpeta nagusiko baimenak ez dira automatikoki azpikarpetetara jartzen, eta bakoitzean baimen desberdinak konfiguratzeko aukera dugu. SYSTEM eta CREATOR OWNER taldeak ere mantendu ditugu.
 
+![Mi foto](img/Sistemak/58.png)
+
 Baimen guztiak konfiguratu ondoren, baimen-taula osatu dugu, karpeta bakoitzean zein taldek dituen irakurtzeko edo idazteko baimenak ikusteko. Azkenik, bezerotik probak egin ditugu, konfigurazioa behar bezala funtzionatzen duela egiaztatzeko.
 
+![Mi foto](img/Sistemak/135.png)
+
 Adibidez, ortuzar.oier erabiltzailearekin saioa hasi dugu. Erabiltzaile hori Zuzendaritza taldekoa denez, karpeta-egitura osoa ikusteko aukera du. Baimenak kontuan hartuta, Giza Baliabideak eta Kontabilitatea karpetetan fitxategiak irakurri besterik ezin ditu egin. Zuzendaritza eta Orokorra karpetetan fitxategiak irakurri eta aldatu ditzake.
+
+![Mi foto](img/Sistemak/89.png)
+
+![Mi foto](img/Sistemak/90.png)
+
+![Mi foto](img/Sistemak/94.png)
+
+![Mi foto](img/Sistemak/92.png)
+
+![Mi foto](img/Sistemak/91.png)
 
 ### 8.1 Karpeten Automatizazioa
 Karpetak sortu eta baimenak esleitu ondoren, karpeten automatizazioa konfiguratu dugu, erabiltzaile bakoitzak bere karpetetarako sarbide zuzenak escritorio-an izan ditzan.
 
 Horretarako, Administración de directivas de grupo ireki dugu eta domeinuan Acceso Directo izeneko GPO bat sortu dugu. Ondoren, Editar → Configuración de usuario → Preferencias → Configuración de Windows → Accesos directos atalean sartu eta bertan lau karpeten sarbide zuzenak konfiguratu ditugu. Izenean karpetaren izena, ubicación escritorio eta ruta de destino-n dagokion karpetaren sareko ibilbidea jarri dugu.
 
+![Mi foto](img/Sistemak/43.png)
+
+![Mi foto](img/Sistemak/41.png)
+
+![Mi foto](img/Sistemak/42.png)
+
 Konfigurazioa amaitu ondoren, aldaketak aplikatzeko, gpupdate /force komandoa exekutatu dugu Windows Server-en eta bezeroan.
 
 Azkenik, konfigurazioa behar bezala aplikatu dela egiaztatzeko, erabiltzaile batekin saioa hasi dugu. Horrela erabiltzaile bakoitzari dagozkion karpeten sarbide zuzenak escritorio-an  agertzen direla eta jarritako baimenak behar bezala funtzionatzen dutela egiaztatu dugu.
+
+![Mi foto](img/Sistemak/93.png)
 
 ## 9. Segurtasun Kopiak
 Segurtasun-kopiak (backup-ak) egitea ezinbesteko neurria da edozein enpresatan. Gaur egun, informazioa da erakunde baten aktibo garrantzitsuenetako bat. Zibereraso baten aurrean (adibidez, ransomware-a), giza akats baten ondorioz, sistema-hutsegite bategatik edo hondamendi natural bategatik datuak galtzeak ondorio kritikoak izan ditzake (lan-geldialdiak, galerak ekonomikoak edo enpresaren izen onaren kaltea). Segurtasun-kopiak egitearen helburu nagusia negozioaren jarraitutasuna bermatzea da, edozein intzidentzia gertatuta ere datuak berreskuratu ahal izateko.
@@ -434,18 +466,37 @@ Aplikatu dugun lehenengo GPOa segurtasun politikari dagokiona izan da. Horretara
 
 Konfigurazioa egiteko, Default Domain Policy aukeran Editar → Configuración del equipo → Directivas → Configuración de Windows → Configuración de seguridad → Directivas de cuenta. Bertan, Longitud mínima de la contraseña 7 karaktere jarri diogu eta la contraseña debe cumplir los requisitos de complejidad aktibatu dugu. Ondoren, Directiva de bloqueo de cuenta atalean, Duración del bloqueo de cuenta 5 minutu eta Umbral de bloqueo de cuenta 5 saiakera oker jarri diogu.
 
+![Mi foto](img/Sistemak/44.png)
+
+![Mi foto](img/Sistemak/45.png)
+
+![Mi foto](img/Sistemak/122.png)
+
 ### 10.2 Fondo Pantalla 
 Bigarren GPOa fondo de pantalla konfiguratzeko sortu dugu. Horretarako, argazki bat deskargatu eta escritorian gorde dugu. Ondoren, Administración de directivas de grupo ireki dugu, domeinua eta ZineStream OU-a zabaldu eta Erabiltzaileak OU-an GPO-a sortu dugu, Fondo Pantalla izenarekin. Horrela, GPO hau Giza Baliabideak, Kontabilitatea eta Zuzendaritza OU-etako erabiltzaileei aplikatuko zaie.
 
 Konfigurazioa egiteko, GPOan Editar → Configuración de usuario → Directivas → Plantillas administrativas → Active Desktop → Active Desktop atalera joan gara. Bertan, Tapiz del escritorio ireki, Habilitada aktibatu eta Nombre del papel tapiz atalean aurretik gordetako argazkiaren ruta jarri dugu.
+
+![Mi foto](img/Sistemak/46.png)
+
+![Mi foto](img/Sistemak/97.png)
+
+![Mi foto](img/Sistemak/123.png)
 
 ### 10.3 Panel de Control 
 Azken GPOa Panel de Controlera sarbidea mugatzeko sortu dugu. Horretarako, Administración de directivas de grupo ireki dugu, domeinua eta ZineStream OU-a zabaldu eta Erabiltzaileak → Zuzendaritza OU-an GPO berri bat sortu dugu, Panel de Control izenarekin. 
 
 Konfigurazioa egiteko, GPOan Editar → Configuración de usuario → Directivas → Plantillas administrativas → Panel de control atalean Prohibir el acceso al Panel de control y a Configuración de PC aukera ireki eta Habilitada aktibatu dugu. Horrela, Zuzendaritzako erabiltzaileek ezin izango dute Panel de control edo konfigurazioa ireki.
 
-Konfigurazioak amaitu ondoren, aldaketak aplikatzeko, gpupdate /force komandoa exekutatu dugu zerbitzarian baita bezeroan. 
+![Mi foto](img/Sistemak/98.png)
+
+![Mi foto](img/Sistemak/125.png)
+
+Konfigurazioak amaitu ondoren, aldaketak aplikatzeko, gpupdate /force komandoa exekutatu dugu zerbitzarian baita bezeroan.
+
 Azkenik, konfigurazioak behar bezala aplikatu direla egiaztatzeko, domeinuan sartuta dagoen bezero batera joan gara eta probak egin ditugu gpresult / komandoa erabilita baita proba erreala eginez.
+
+![Mi foto](img/Sistemak/124.png)
 
 ## 11 Monitorizazioa eta Muga Alertak:
 Lehenik eta behin, Monitor de rendimiento ireki dugu. Bertan sistemaren errendimendua kontrolatzeko monitorizazioak eta muga-alertak konfiguratu ditugu, CPU, RAM memoriaren, diskoaren eta sarearen erabilera kontrolatzeko.
@@ -457,11 +508,27 @@ Horretarako, Nuevo conjunto de recopiladores de datos sortu dugu, eta ondoren, D
 * RAM: 10.000.000 byte baino gehiago
 * Prozesadorea (CPU): 80tik gorakoa
 
+![Mi foto](img/Sistemak/99.png)
+
+![Mi foto](img/Sistemak/102.png)
+
+![Mi foto](img/Sistemak/103.png)
+
+![Mi foto](img/Sistemak/104.png)
+
+![Mi foto](img/Sistemak/105.png)
+
 Monitorizazio guztietan, 5 segundoko intervalo de muestra ezarri dugu. Gainera, Acción de alerta atalean, Registrar una entrada en el registro de eventos de aplicación aukera hautatu dugu.
+
+![Mi foto](img/Sistemak/106.png)
 
 Ondoren, Monitor de rendimiento tresnan, Agregar contadores aukera erabili dugu, konfiguratutako baliabideen erabilera grafiko batean ikusteko.
 
+![Mi foto](img/Sistemak/101.png)
+
 Azkenik, proba bat egin dugu Chrome-n hainbat pestaña irekiz, RAM memoriaren erabilera handitzeko. Ondoren, Visor de eventos-en egiaztatu dugu alerta aktibatu dela eta dagokion gertaera aplikazioen erregistroan agertu dela.
+
+![Mi foto](img/Sistemak/100.png)
 
 ## 12 Urruneko kudeaketa (Active Directory, Windows Admin Center)
 Atal honetan, oso erabilgarria izan daitekeen tresna bat jarri dugu martxan. Windows 11 bezeroetan, Windows Admin Center softwarea instalatu dugu. Honi esker, gure zerbitzariko Active Directory-a bezeroa den ekipo batetik administratu dezakegu. Honek zerbitzariraino joan gabe gure Active Directory-a beste ekipo batetik kontrolatzeko aukera ematen digu, eta hori oso praktikoa da.
