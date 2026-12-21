@@ -598,6 +598,7 @@ Sare isolatu batean (Barne sarea / Internal Network) kanpoko sarerik ez egoteak 
 2.	Zerbitzariaren makina birtualean (VirtualBox): Joan Configuración → Almacenamiento → Controlador IDE / Unidad óptica atalera eta hautatu Seleccionar un archivo de disco (ISO fitxategia).
 3.	Fitxategiak ateratzea: Zerbitzariaren barruan, ISO muntatutako unitatetik sources\boot.wim eta sources\install.wim fitxategiak hartuko ditu WDS (Hauek aurretik kopiatu ditugu karpetara copiatu ditugu). Oharra: WDS-k install.wim behar du; ISOak install.esd badu, aurretik .wim formatura bihurtu beharko da (Horretarako erabili dugun Powershell komandoa: dism /export-image /SourceImageFile:D:\sources\install.esd /SourceIndex:1 /DestinationImageFile:C:\install.wim /Compress:max /CheckIntegrity).
 4.	Sareko isolamendua mantentzea: Bi makina birtualek sare-egokitzaile bera erabili behar dute Barne sarea (Internal Network) moduan (izen bera jarrita, adibidez intnet).
+
 ### 14.1 Aurrebaldintzak
 * Active Directory (AD DS) eta DNS martxan (2Erronka3T.lan domeinua).
 * DHCP zerbitzaria sare berean (bezeroari IP helbidea esleitzeko).
