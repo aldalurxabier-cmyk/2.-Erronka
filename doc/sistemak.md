@@ -545,11 +545,13 @@ Hau aktibatzeko, honako pauso hauek jarraitu ditugu:
 
 * Honen ondoren, ekipo bezeroan Windows Admin Center instalatu dugu. Instalatzerako garaian, gure zerbitzariaren izena eta domeinua jarri dizkiogu; izan ere, hori izango da urrunetik kontrolatu nahi den Active Directory-a.
 
+![Mi foto](img/Sistemak/136.png)
+![Mi foto](img/Sistemak/137.png)
 ![Mi foto](img/Sistemak/116.png)
 
 * Amaitzeko, Windows Admin Center exekutatu dugu, eta web-nabigatzailean aurretik sortu dugun Kudeaketa erabiltzailea eta bere pasahitza sartu ditugu. 
 
-(ARGAZKIA)
+![Mi foto](img/Sistemak/138.png)
 
 Azkenik, zerbitzariko Active Directory-a ikustera eta honen urruneko kontrola izatera iritsi gara.
 
