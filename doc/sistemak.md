@@ -607,29 +607,39 @@ Sare isolatu batean (Barne sarea / Internal Network) kanpoko sarerik ez egoteak 
 
 ### 14.2 Inplementazio-prozesua pausoz pauso
 
-1. WDS rola instalatu zerbitzarian.
+* WDS rola instalatu zerbitzarian.
 
 Ireki Administrador del servidor → Agregar roles y características eta hautatu Servicios de implementación de Windows (Deployment Server eta Transport Server markatuta).
 
-2. WDS konfiguratu: AD integrazioa eta PXE.
+* WDS konfiguratu: AD integrazioa eta PXE.
 
 Ireki Servicios de implementación de Windows, egin eskuin-klik zerbitzarian → Configurar servidor, aukeratu Integrado con Active Directory eta zehaztu RemoteInstall karpeta (D:/WDS). DHCP zerbitzari berean badago, markatu DHCP atxikitzea saihesteko/konfiguratzeko aukerak; PXE erantzunean, aukeratu Responder a todos los equipos cliente (conocidos y desconocidos).
 
 Egiaztapena: Morroiak akatsik gabe amaitzen du eta zerbitzariaren zuhaitza sortzen da.
 
-3. Boot eta Install irudiak gehitu: ISO muntatutik.
+* Boot eta Install irudiak gehitu: ISO muntatutik.
 
 Muntatutako ISOtik, gehitu Imágenes de arranque atalean sources\boot.wim eta Imágenes de instalación atalean (talde bat sortuta, adib. Windows10 edo Windows11) sources\install.wim.
 
 Egiaztapena: Bi irudi-zerrendetan agertzen dira egoera aktiboarekin.
 
-4. Zerbitzua abiarazi:WDS egoera.
+* Zerbitzua abiarazi:WDS egoera.
 
 Egin eskuin-klik zerbitzarian → Todas las tareas → Iniciar.
 Egiaztapena: Zerbitzariaren ikonoak egoera aktiboa/berdea erakusten du.
 
-5. Bezeroa prestatu eta PXE bidez abiarazi: VirtualBox bezeroa.
+* Bezeroa prestatu eta PXE bidez abiarazi: VirtualBox bezeroa.
 
 Sortu makina birtual berri bat disko hutsarekin (ISOrik gabe), esleitu Barne sarea bera, gaitu sareko abiaraztea (Sistema → Orden de arranque → Red markatuta) eta piztu. DHCPtik IPa jasotzean, sakatu F12 (edo dagokion tekla) WDS instalatzailean sartzeko.
 
-Hau egindakoan, Windows-aren instalazio menura iritsi gara eta sistema eragilea instalatu ahal izan dugu.
+Argazkiak:
+
+![Mi foto](img/Sistemak/139.png)
+![Mi foto](img/Sistemak/140.png)
+![Mi foto](img/Sistemak/141.png)
+![Mi foto](img/Sistemak/142.png)
+![Mi foto](img/Sistemak/143.png)
+![Mi foto](img/Sistemak/144.png)
+![Mi foto](img/Sistemak/145.png)
+![Mi foto](img/Sistemak/146.png)
+![Mi foto](img/Sistemak/147.png)
